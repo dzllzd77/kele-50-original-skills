@@ -1,8 +1,8 @@
-# 可乐原创中文技能库（170个）
+# 可乐原创中文技能库（180个）
 
-中文 AI 智能体技能库，共 **170 个**技能：编号 1–70（kele_orig）+ 101–200（kele_innov）。
+中文 AI 智能体技能库，共 **180 个**技能：编号 1–70（kele_orig）+ 101–210（kele_innov）。
 **编号跳号说明**：71–100 为预留段（原计划第二批原创，未发布），故从70跳到101，非缺失。
-早期版本为五类每类10个共50个，后扩展至170个，本README以170为准。
+早期版本为五类每类10个共50个，后扩展至180个，本README以180为准。
 每个技能含 `SKILL.md`（frontmatter name/description + 用途/步骤/红线）与无密钥自测 `selftest.py`。自测验证结构与示例逻辑，不等于真实场景效果验证，重要任务请人工复核。
 
 ## 检查
@@ -210,3 +210,18 @@ python3 skills/<技能目录>/selftest.py
 
 ## 许可证
 MIT，见 LICENSE。
+
+
+### GitHub优秀项目方法论转化（201–210，2026-12-24新增）
+学 superpowers / mattpocock/skills / addyosmani/agent-skills / anthropics/skills / last30days / humanizer / security-audit / marketingskills 方法论（许可证已核，MIT/Apache-2.0，只学方法不照抄），中文原创转化，连成规格→澄清→切片→验收→审计→发布整体。每技能自测≥8项含红线拦截与去重。
+
+- `kele_innov_201_spec_before_build` — 先规格后动手
+- `kele_innov_202_grill_clarify_gate` — 追问澄清门禁
+- `kele_innov_203_small_slice_delivery` — 小切片交付
+- `kele_innov_204_evidence_verify_gate` — 证据验收门禁
+- `kele_innov_205_progressive_disclosure_skill` — 渐进披露技能设计
+- `kele_innov_206_recent_signal_research` — 近30天信号调研
+- `kele_innov_207_humanize_zh_copy` — 中文去AI味
+- `kele_innov_208_light_security_audit` — 轻量安全审计
+- `kele_innov_209_conversion_copy_test` — 转化文案实验
+- `kele_innov_210_lifecycle_ship_checklist` — 全生命周期发布清单
