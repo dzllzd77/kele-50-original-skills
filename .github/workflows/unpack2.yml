@@ -12,7 +12,7 @@ jobs:
       - name: Unpack update zips into skills
         run: |
           python3 - <<'PY'
-          import os, shutil, zipfile, pathlib, sys
+          import shutil, zipfile, pathlib, sys
           root=pathlib.Path('.')
           skills=root/'skills'; skills.mkdir(exist_ok=True)
           before={p.name for p in skills.iterdir() if p.is_dir()}
@@ -28,36 +28,27 @@ jobs:
               if (tmp/'__MACOSX').exists(): shutil.rmtree(tmp/'__MACOSX')
               src=tmp
               while True:
-                  items=[p for p in src.iterdir() if p.name not in ('__MACOSX',)]
-                  if len(items)==1 and items[0].is_dir() and items[0].name!='skills' and not (items[0]/'SKILL.md').exists() and not any((items[0]/n).exists() for n in ('skill.md','README.md')):
-                      # single wrapper dir, unless it itself is a skill dir containing files
-                      sub=[p for p in items[0].iterdir() if p.is_dir()]
-                      if sub: src=items[0]; continue
+                  items=[p for p in src.iterdir() if p.name!='__MACOSX']
+                  if len(items)==1 and items[0].is_dir() and items[0].name!='skills':
+                      if any(p.is_dir() for p in items[0].iterdir()): src=items[0]; continue
                   break
-              if (src/'skills').is_dir():
-                  items=list((src/'skills').iterdir())
-              else:
-                  items=list(src.iterdir())
-              print(zname,'src',src,'items',sorted(p.name for p in items)[:10],'... total',len(items))
+              items=list((src/'skills').iterdir()) if (src/'skills').is_dir() else list(src.iterdir())
+              print(zname,'src',src,'total',len(items),sorted(p.name for p in items)[:5])
               for p in items:
                   if p.name in ('README.md','LICENSE','.gitignore','__MACOSX','.DS_Store'): continue
                   dest=skills/p.name
                   if p.is_dir():
                       if dest.exists(): shutil.rmtree(dest)
                       shutil.copytree(p,dest)
-                  else:
-                      shutil.copy2(p,dest)
+                  else: shutil.copy2(p,dest)
               z.unlink()
           after=sorted(p.name for p in skills.iterdir() if p.is_dir())
           new=[n for n in after if n not in before]
-          print('after',len(after),'new',len(new))
-          print('new dirs',new)
-          if len(after)!=170:
-              print('ERROR count !=170',after); sys.exit(1)
+          print('after',len(after),'new',len(new),new)
+          if len(after)!=170: print('ERROR count !=170'); sys.exit(1)
           readme=root/'README.md'
           text=readme.read_text(encoding='utf-8') if readme.exists() else '# 可乐170个原创中文技能\n'
-          for a,b in [('可乐50个','可乐170个'),('50个原创','170个原创'),('共50个','共170个'),('50 个原创','170 个原创'),('50个技能','170个技能')]:
-              text=text.replace(a,b)
+          for a,b in [('可乐50个','可乐170个'),('50个原创','170个原创'),('共50个','共170个'),('50 个原创','170 个原创'),('50个技能','170个技能')]: text=text.replace(a,b)
           if '冲1000' not in text:
               text=text.rstrip()+'\n\n## 更新：共170个原创中文技能，冲1000\n\n新增 51-70（20个）与 101-200（100个），与原有 50 个合计 170 个原创中文技能，目标冲1000个。每条带自测。\n\n新增技能目录（'+str(len(new))+'个）：\n\n'+'\n'.join('- `skills/'+n+'`' for n in new)+'\n'
           readme.write_text(text,encoding='utf-8')
