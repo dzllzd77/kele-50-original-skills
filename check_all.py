@@ -7,7 +7,7 @@ import pathlib, re, subprocess, sys
 root = pathlib.Path(__file__).parent / "skills"
 dirs = sorted(d for d in root.iterdir() if d.is_dir())
 SECTION_GROUPS = [
-    ("用途", ["## 用途", "## 用途一句话"]),
+    ("用途", ["## 用途", "## 用途一句话", "## 定位"]),
     ("输入", ["## 输入", "## 适用输入"]),
     ("步骤", ["## 步骤", "## 执行步骤"]),
     ("输出", ["## 输出", "## 输出物"]),
