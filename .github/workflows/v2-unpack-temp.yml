@@ -15,15 +15,16 @@ jobs:
         run: |
           set -e
           unzip -o kele-skills-v2-optimized.zip
+          echo CI_CONTENT_START; cat .github/workflows/ci.yml; echo CI_CONTENT_END
+          ls .github/workflows/
           for i in $(seq 1001 1020); do rm -rf skills/kele_cm_${i} skills/kele_cm_${i}_* skills/kele_cm_${i}-*; done
-          rm -f kele-skills-v2-optimized.zip .github/workflows/v2-unpack-temp.yml
+          rm -f kele-skills-v2-optimized.zip .github/workflows/ci.yml
           echo "ROOT:"; ls -la
-          echo "SKILLS_COUNT:"; ls skills | wc -l; ls skills | head -20; ls skills | tail -30
+          echo "SKILLS_COUNT:"; ls skills | wc -l; ls skills | tail -30
           echo "OLD_REMAIN:"; ls -d skills/kele_cm_10* 2>/dev/null || echo none
           python3 check_all.py || echo CHECK_ALL_FAILED
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git status --short | head -100
           git commit -m "优化: 修LICENSE标准MIT/编号唯一1-1140/精选20入口/整体调度/CI"
           git push
