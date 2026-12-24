@@ -1,0 +1,31 @@
+name: unpack
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack release zip
+        run: |
+          set -e
+          if [ ! -f kele-50-original-skills.zip ]; then echo 'zip already unpacked'; exit 0; fi
+          mkdir -p /tmp/unpack
+          unzip -q -o kele-50-original-skills.zip -d /tmp/unpack
+          rm -rf /tmp/unpack/__MACOSX
+          find /tmp/unpack -name .DS_Store -delete
+          count=$(find /tmp/unpack -mindepth 1 -maxdepth 1 | wc -l)
+          first=$(find /tmp/unpack -mindepth 1 -maxdepth 1 | head -n 1)
+          if [ "$count" -eq 1 ] && [ -d "$first" ]; then src="$first"; else src=/tmp/unpack; fi
+          cp -a "$src"/. .
+          rm -f kele-50-original-skills.zip
+          rm -f .github/workflows/unpack.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m '解压发布可乐50个原创中文AI技能'
+          git push
