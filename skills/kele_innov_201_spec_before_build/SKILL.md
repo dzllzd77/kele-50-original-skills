@@ -9,10 +9,10 @@ description: 接活先写一页规格：目标、范围、不做、验收、价�
 接活先写一页规格：目标、范围、不做、验收、价格边界，确认后再动手，防返工防亏。
 
 ## 方法论来源（学方法不照抄）
-obra/superpowers 与 addyosmani/agent-skills 的 spec-before-code 方法论（MIT，只学方法）。本技能为中文原创转化，MIT开源。
+obra/superpowers https://github.com/obra/superpowers（MIT，2026-12-24核）；addyosmani/agent-skills https://github.com/addyosmani/agent-skills（MIT，2026-12-24核）。只学方法，本技能中文原创。
 
 ## 输入
-任务目标、已有素材、预算/截止、验收口径；缺失项先按202澄清。
+必填：客户目标一句话、交付物形态、已有素材清单。可选：预算上限、截止时间、参考样例。缺必填项时列缺口清单交202分级，不自行假设价格与工期。
 
 ## 步骤
 1. 写目标一句话：谁付钱、交付什么、多少钱
@@ -22,7 +22,10 @@ obra/superpowers 与 addyosmani/agent-skills 的 spec-before-code 方法论（MI
 5. 客户确认规格再开工
 
 ## 输出
-可核对的交付物 + 证据（文件/数字/复跑结果）+ 未完成与卡点。
+一页规格单：目标/范围/不做清单/验收条目/价格与改稿边界/确认状态（待确认或已确认+日期）。不是成品本身。
+
+## 验收标准
+验收：五字段齐全；每条验收可核对（数字或文件）；未确认规格时状态必须为待确认，不得开工承诺。
 
 ## 红线
 - 没确认规格不承诺工期价格
