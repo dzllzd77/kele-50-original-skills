@@ -1,0 +1,29 @@
+name: v32-unpack-temp
+on:
+  push:
+    paths:
+      - '.github/workflows/v32-unpack-temp.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack v3.2 docs
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo ZIP_LIST; unzip -l kele-skills-v3.2-docs.zip
+          mkdir -p /tmp/wf_orig && cp -a .github/workflows/. /tmp/wf_orig/
+          unzip -o kele-skills-v3.2-docs.zip
+          rm -rf .github/workflows && mkdir -p .github/workflows && cp -a /tmp/wf_orig/. .github/workflows/
+          rm -f kele-skills-v3.2-docs.zip
+          echo CHANGED; git status --short
+          echo DIFF; git diff -- README.md SLIM.md | head -200
+          python3 check_all.py || echo CHECK_FAILED
+          git add -A
+          git commit -m "docs: v3.2文档数字统一(README/SLIM)" || echo NO_CHANGES
+          git push
+          git log --oneline -3
