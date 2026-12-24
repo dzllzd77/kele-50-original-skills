@@ -1,6 +1,6 @@
-# 可乐50个原创中文技能
+# 可乐170个原创中文技能
 
-一套中文原创的 AI 智能体技能库：赚钱接单、抖音做片、求职、模型部署与省额度、通用工具，每类10个，共50个。每个技能含 `SKILL.md`（用途/输入/步骤/输出/红线）与无密钥自测 `selftest.py`。
+一套中文原创的 AI 智能体技能库：赚钱接单、抖音做片、求职、模型部署与省额度、通用工具，每类10个，共170个。每个技能含 `SKILL.md`（用途/输入/步骤/输出/红线）与无密钥自测 `selftest.py`。
 
 ## 使用方法
 
@@ -87,3 +87,130 @@ python3 skills/<技能目录>/selftest.py
 ## 许可证
 
 MIT，见 LICENSE。
+
+## 更新：共170个原创中文技能，冲1000
+
+新增 51-70（20个）与 101-200（100个），与原有 50 个合计 170 个原创中文技能，目标冲1000个。每条带自测。
+
+新增技能目录（120个）：
+
+- `skills/kele_innov_101_merchant_storefront_photo_plan`
+- `skills/kele_innov_102_restaurant_new_dish_launch`
+- `skills/kele_innov_103_beauty_salon_appointment_funnel`
+- `skills/kele_innov_104_fitness_trial_class_offer`
+- `skills/kele_innov_105_promo_film_15s_cutdown`
+- `skills/kele_innov_106_promo_film_voice_casting`
+- `skills/kele_innov_107_ppt_data_storyline`
+- `skills/kele_innov_108_ppt_speaker_notes`
+- `skills/kele_innov_109_resume_ats_keyword`
+- `skills/kele_innov_110_resume_quantify_achievements`
+- `skills/kele_innov_111_ai_service_faq_tuning`
+- `skills/kele_innov_112_ai_service_escalation`
+- `skills/kele_innov_113_ecommerce_title_selling_points`
+- `skills/kele_innov_114_ecommerce_detail_page_structure`
+- `skills/kele_innov_115_ecommerce_review_reply`
+- `skills/kele_innov_116_office_excel_dashboard`
+- `skills/kele_innov_117_office_word_template`
+- `skills/kele_innov_118_office_pdf_form_fill`
+- `skills/kele_innov_119_merchant_groupbuy_page`
+- `skills/kele_innov_120_client_monthly_report`
+- `skills/kele_innov_121_hook_ab_variant`
+- `skills/kele_innov_122_storyboard_shotlist_timing`
+- `skills/kele_innov_123_true_motion_prompt_chain`
+- `skills/kele_innov_124_voiceover_pacing_breath`
+- `skills/kele_innov_125_subtitle_semantic_break`
+- `skills/kele_innov_126_cover_thumbnail_contrast`
+- `skills/kele_innov_127_topic_series_planning`
+- `skills/kele_innov_128_retention_curve_review`
+- `skills/kele_innov_129_comment_seed_question`
+- `skills/kele_innov_130_live_clip_highlight`
+- `skills/kele_innov_131_opening_visual_proof`
+- `skills/kele_innov_132_broll_matching`
+- `skills/kele_innov_133_music_beat_cutting`
+- `skills/kele_innov_134_dialogue_duet_script`
+- `skills/kele_innov_135_product_demo_shot`
+- `skills/kele_innov_136_caption_keyword_highlight`
+- `skills/kele_innov_137_publish_window_test`
+- `skills/kele_innov_138_audience_persona_angle`
+- `skills/kele_innov_139_remake_iteration_log`
+- `skills/kele_innov_140_loop_ending_design`
+- `skills/kele_innov_141_ai_product_ops_resume_angle`
+- `skills/kele_innov_142_ai_app_ops_case_story`
+- `skills/kele_innov_143_aigc_portfolio_evidence_chain`
+- `skills/kele_innov_144_ai_sales_ops_pipeline_talk`
+- `skills/kele_innov_145_ai_newmedia_ops_calendar_proof`
+- `skills/kele_innov_146_ai_design_creation_brief`
+- `skills/kele_innov_147_jd_keyword_mirror_no_fabrication`
+- `skills/kele_innov_148_six_direction_routing`
+- `skills/kele_innov_149_shanghai_location_commute_filter`
+- `skills/kele_innov_150_double_rest_social_security_verify`
+- `skills/kele_innov_151_recruiter_first_reply_30s`
+- `skills/kele_innov_152_interview_story_star_ai`
+- `skills/kele_innov_153_portfolio_3min_walkthrough`
+- `skills/kele_innov_154_offer_compare_total_package`
+- `skills/kele_innov_155_salary_negotiation_anchor`
+- `skills/kele_innov_156_company_risk_redflag_scan`
+- `skills/kele_innov_157_application_batch_rhythm`
+- `skills/kele_innov_158_reply_sla_followup_ladder`
+- `skills/kele_innov_159_interview_question_bank_six`
+- `skills/kele_innov_160_onboarding_first_week_plan`
+- `skills/kele_innov_161_tiered_fallback_chain`
+- `skills/kele_innov_162_task_quota_budget`
+- `skills/kele_innov_163_request_dedup_idempotency`
+- `skills/kele_innov_164_context_window_slicing`
+- `skills/kele_innov_165_streaming_early_stop`
+- `skills/kele_innov_166_batch_request_merging`
+- `skills/kele_innov_167_cache_freshness_invalidation`
+- `skills/kele_innov_168_golden_eval_dataset`
+- `skills/kele_innov_169_shadow_ab_evaluation`
+- `skills/kele_innov_170_local_quantization_choice`
+- `skills/kele_innov_171_local_inference_tuning`
+- `skills/kele_innov_172_browser_session_reuse`
+- `skills/kele_innov_173_page_snapshot_diff`
+- `skills/kele_innov_174_quota_expiry_calendar`
+- `skills/kele_innov_175_key_rotation_leak_response`
+- `skills/kele_innov_176_health_probe_synthetic`
+- `skills/kele_innov_177_cost_per_deliverable`
+- `skills/kele_innov_178_latency_budget_slo`
+- `skills/kele_innov_179_token_preflight_estimator`
+- `skills/kele_innov_180_offline_degradation_mode`
+- `skills/kele_innov_181_doc_version_diff`
+- `skills/kele_innov_182_sheet_formula_audit`
+- `skills/kele_innov_183_meeting_action_tracker`
+- `skills/kele_innov_184_news_cross_check`
+- `skills/kele_innov_185_study_mistake_review`
+- `skills/kele_innov_186_decision_premortem`
+- `skills/kele_innov_187_time_block_planner`
+- `skills/kele_innov_188_file_naming_rule`
+- `skills/kele_innov_189_image_prompt_negative`
+- `skills/kele_innov_190_voice_pacing_rhythm`
+- `skills/kele_innov_191_data_outlier_cleaning`
+- `skills/kele_innov_192_report_chart_selection`
+- `skills/kele_innov_193_doc_toc_anchor`
+- `skills/kele_innov_194_sheet_pivot_design`
+- `skills/kele_innov_195_meeting_agenda_control`
+- `skills/kele_innov_196_news_headline_fact`
+- `skills/kele_innov_197_reading_notes_action`
+- `skills/kele_innov_198_decision_weighted_score`
+- `skills/kele_innov_199_batch_rename_preview`
+- `skills/kele_innov_200_report_exec_summary`
+- `skills/kele_orig_51_package_upsell_ladder`
+- `skills/kele_orig_52_client_triage_filter`
+- `skills/kele_orig_53_capacity_schedule_promise`
+- `skills/kele_orig_54_review_referral_engine`
+- `skills/kele_orig_55_audio_music_sync`
+- `skills/kele_orig_56_character_consistency`
+- `skills/kele_orig_57_vertical_composition_camera`
+- `skills/kele_orig_58_series_follow_collection`
+- `skills/kele_orig_59_test_task_boundary`
+- `skills/kele_orig_60_referral_ask`
+- `skills/kele_orig_61_channel_review`
+- `skills/kele_orig_62_post_interview_followup`
+- `skills/kele_orig_63_output_budget_guard`
+- `skills/kele_orig_64_batch_coalescing_offpeak`
+- `skills/kele_orig_65_context_tiering_summary`
+- `skills/kele_orig_66_retry_cost_gate`
+- `skills/kele_orig_67_link_triage`
+- `skills/kele_orig_68_layered_summary`
+- `skills/kele_orig_69_faq_builder`
+- `skills/kele_orig_70_checklist_builder`
