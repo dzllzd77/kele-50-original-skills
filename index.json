@@ -1,0 +1,5742 @@
+[
+ {
+  "n": 71,
+  "name": "kele_innov_071_restaurant_clarify",
+  "title": "本地餐饮需求澄清",
+  "domain": "本地餐饮",
+  "task": "需求澄清"
+ },
+ {
+  "n": 72,
+  "name": "kele_innov_072_restaurant_spec",
+  "title": "本地餐饮规格编写",
+  "domain": "本地餐饮",
+  "task": "规格编写"
+ },
+ {
+  "n": 73,
+  "name": "kele_innov_073_restaurant_quote",
+  "title": "本地餐饮报价估算",
+  "domain": "本地餐饮",
+  "task": "报价估算"
+ },
+ {
+  "n": 74,
+  "name": "kele_innov_074_restaurant_schedule",
+  "title": "本地餐饮排期计划",
+  "domain": "本地餐饮",
+  "task": "排期计划"
+ },
+ {
+  "n": 75,
+  "name": "kele_innov_075_restaurant_materials",
+  "title": "本地餐饮素材清单",
+  "domain": "本地餐饮",
+  "task": "素材清单"
+ },
+ {
+  "n": 76,
+  "name": "kele_innov_076_restaurant_draft",
+  "title": "本地餐饮初稿生成",
+  "domain": "本地餐饮",
+  "task": "初稿生成"
+ },
+ {
+  "n": 77,
+  "name": "kele_innov_077_restaurant_qc",
+  "title": "本地餐饮质量检查",
+  "domain": "本地餐饮",
+  "task": "质量检查"
+ },
+ {
+  "n": 78,
+  "name": "kele_innov_078_restaurant_accept",
+  "title": "本地餐饮证据验收",
+  "domain": "本地餐饮",
+  "task": "证据验收"
+ },
+ {
+  "n": 79,
+  "name": "kele_innov_079_restaurant_communicate",
+  "title": "本地餐饮客户沟通",
+  "domain": "本地餐饮",
+  "task": "客户沟通"
+ },
+ {
+  "n": 80,
+  "name": "kele_innov_080_restaurant_deliver",
+  "title": "本地餐饮交付打包",
+  "domain": "本地餐饮",
+  "task": "交付打包"
+ },
+ {
+  "n": 81,
+  "name": "kele_innov_081_restaurant_review",
+  "title": "本地餐饮复盘改进",
+  "domain": "本地餐饮",
+  "task": "复盘改进"
+ },
+ {
+  "n": 82,
+  "name": "kele_innov_082_restaurant_risk",
+  "title": "本地餐饮风险排查",
+  "domain": "本地餐饮",
+  "task": "风险排查"
+ },
+ {
+  "n": 83,
+  "name": "kele_innov_083_restaurant_data_review",
+  "title": "本地餐饮数据复盘",
+  "domain": "本地餐饮",
+  "task": "数据复盘"
+ },
+ {
+  "n": 84,
+  "name": "kele_innov_084_restaurant_copy",
+  "title": "本地餐饮文案优化",
+  "domain": "本地餐饮",
+  "task": "文案优化"
+ },
+ {
+  "n": 85,
+  "name": "kele_innov_085_restaurant_automation",
+  "title": "本地餐饮流程自动化",
+  "domain": "本地餐饮",
+  "task": "流程自动化"
+ },
+ {
+  "n": 86,
+  "name": "kele_innov_086_restaurant_template",
+  "title": "本地餐饮模板沉淀",
+  "domain": "本地餐饮",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 87,
+  "name": "kele_innov_087_restaurant_case",
+  "title": "本地餐饮案例包装",
+  "domain": "本地餐饮",
+  "task": "案例包装"
+ },
+ {
+  "n": 88,
+  "name": "kele_innov_088_restaurant_followup",
+  "title": "本地餐饮跟进提醒",
+  "domain": "本地餐饮",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 89,
+  "name": "kele_innov_089_restaurant_cost",
+  "title": "本地餐饮成本核算",
+  "domain": "本地餐饮",
+  "task": "成本核算"
+ },
+ {
+  "n": 90,
+  "name": "kele_innov_090_restaurant_publish",
+  "title": "本地餐饮发布清单",
+  "domain": "本地餐饮",
+  "task": "发布清单"
+ },
+ {
+  "n": 91,
+  "name": "kele_innov_091_beauty_clarify",
+  "title": "美业门店需求澄清",
+  "domain": "美业门店",
+  "task": "需求澄清"
+ },
+ {
+  "n": 92,
+  "name": "kele_innov_092_beauty_spec",
+  "title": "美业门店规格编写",
+  "domain": "美业门店",
+  "task": "规格编写"
+ },
+ {
+  "n": 93,
+  "name": "kele_innov_093_beauty_quote",
+  "title": "美业门店报价估算",
+  "domain": "美业门店",
+  "task": "报价估算"
+ },
+ {
+  "n": 94,
+  "name": "kele_innov_094_beauty_schedule",
+  "title": "美业门店排期计划",
+  "domain": "美业门店",
+  "task": "排期计划"
+ },
+ {
+  "n": 95,
+  "name": "kele_innov_095_beauty_materials",
+  "title": "美业门店素材清单",
+  "domain": "美业门店",
+  "task": "素材清单"
+ },
+ {
+  "n": 96,
+  "name": "kele_innov_096_beauty_draft",
+  "title": "美业门店初稿生成",
+  "domain": "美业门店",
+  "task": "初稿生成"
+ },
+ {
+  "n": 97,
+  "name": "kele_innov_097_beauty_qc",
+  "title": "美业门店质量检查",
+  "domain": "美业门店",
+  "task": "质量检查"
+ },
+ {
+  "n": 98,
+  "name": "kele_innov_098_beauty_accept",
+  "title": "美业门店证据验收",
+  "domain": "美业门店",
+  "task": "证据验收"
+ },
+ {
+  "n": 99,
+  "name": "kele_innov_099_beauty_communicate",
+  "title": "美业门店客户沟通",
+  "domain": "美业门店",
+  "task": "客户沟通"
+ },
+ {
+  "n": 100,
+  "name": "kele_innov_100_beauty_deliver",
+  "title": "美业门店交付打包",
+  "domain": "美业门店",
+  "task": "交付打包"
+ },
+ {
+  "n": 211,
+  "name": "kele_innov_211_beauty_review",
+  "title": "美业门店复盘改进",
+  "domain": "美业门店",
+  "task": "复盘改进"
+ },
+ {
+  "n": 212,
+  "name": "kele_innov_212_beauty_risk",
+  "title": "美业门店风险排查",
+  "domain": "美业门店",
+  "task": "风险排查"
+ },
+ {
+  "n": 213,
+  "name": "kele_innov_213_beauty_data_review",
+  "title": "美业门店数据复盘",
+  "domain": "美业门店",
+  "task": "数据复盘"
+ },
+ {
+  "n": 214,
+  "name": "kele_innov_214_beauty_copy",
+  "title": "美业门店文案优化",
+  "domain": "美业门店",
+  "task": "文案优化"
+ },
+ {
+  "n": 215,
+  "name": "kele_innov_215_beauty_automation",
+  "title": "美业门店流程自动化",
+  "domain": "美业门店",
+  "task": "流程自动化"
+ },
+ {
+  "n": 216,
+  "name": "kele_innov_216_beauty_template",
+  "title": "美业门店模板沉淀",
+  "domain": "美业门店",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 217,
+  "name": "kele_innov_217_beauty_case",
+  "title": "美业门店案例包装",
+  "domain": "美业门店",
+  "task": "案例包装"
+ },
+ {
+  "n": 218,
+  "name": "kele_innov_218_beauty_followup",
+  "title": "美业门店跟进提醒",
+  "domain": "美业门店",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 219,
+  "name": "kele_innov_219_beauty_cost",
+  "title": "美业门店成本核算",
+  "domain": "美业门店",
+  "task": "成本核算"
+ },
+ {
+  "n": 220,
+  "name": "kele_innov_220_beauty_publish",
+  "title": "美业门店发布清单",
+  "domain": "美业门店",
+  "task": "发布清单"
+ },
+ {
+  "n": 221,
+  "name": "kele_innov_221_fitness_clarify",
+  "title": "健身教练需求澄清",
+  "domain": "健身教练",
+  "task": "需求澄清"
+ },
+ {
+  "n": 222,
+  "name": "kele_innov_222_fitness_spec",
+  "title": "健身教练规格编写",
+  "domain": "健身教练",
+  "task": "规格编写"
+ },
+ {
+  "n": 223,
+  "name": "kele_innov_223_fitness_quote",
+  "title": "健身教练报价估算",
+  "domain": "健身教练",
+  "task": "报价估算"
+ },
+ {
+  "n": 224,
+  "name": "kele_innov_224_fitness_schedule",
+  "title": "健身教练排期计划",
+  "domain": "健身教练",
+  "task": "排期计划"
+ },
+ {
+  "n": 225,
+  "name": "kele_innov_225_fitness_materials",
+  "title": "健身教练素材清单",
+  "domain": "健身教练",
+  "task": "素材清单"
+ },
+ {
+  "n": 226,
+  "name": "kele_innov_226_fitness_draft",
+  "title": "健身教练初稿生成",
+  "domain": "健身教练",
+  "task": "初稿生成"
+ },
+ {
+  "n": 227,
+  "name": "kele_innov_227_fitness_qc",
+  "title": "健身教练质量检查",
+  "domain": "健身教练",
+  "task": "质量检查"
+ },
+ {
+  "n": 228,
+  "name": "kele_innov_228_fitness_accept",
+  "title": "健身教练证据验收",
+  "domain": "健身教练",
+  "task": "证据验收"
+ },
+ {
+  "n": 229,
+  "name": "kele_innov_229_fitness_communicate",
+  "title": "健身教练客户沟通",
+  "domain": "健身教练",
+  "task": "客户沟通"
+ },
+ {
+  "n": 230,
+  "name": "kele_innov_230_fitness_deliver",
+  "title": "健身教练交付打包",
+  "domain": "健身教练",
+  "task": "交付打包"
+ },
+ {
+  "n": 231,
+  "name": "kele_innov_231_fitness_review",
+  "title": "健身教练复盘改进",
+  "domain": "健身教练",
+  "task": "复盘改进"
+ },
+ {
+  "n": 232,
+  "name": "kele_innov_232_fitness_risk",
+  "title": "健身教练风险排查",
+  "domain": "健身教练",
+  "task": "风险排查"
+ },
+ {
+  "n": 233,
+  "name": "kele_innov_233_fitness_data_review",
+  "title": "健身教练数据复盘",
+  "domain": "健身教练",
+  "task": "数据复盘"
+ },
+ {
+  "n": 234,
+  "name": "kele_innov_234_fitness_copy",
+  "title": "健身教练文案优化",
+  "domain": "健身教练",
+  "task": "文案优化"
+ },
+ {
+  "n": 235,
+  "name": "kele_innov_235_fitness_automation",
+  "title": "健身教练流程自动化",
+  "domain": "健身教练",
+  "task": "流程自动化"
+ },
+ {
+  "n": 236,
+  "name": "kele_innov_236_fitness_template",
+  "title": "健身教练模板沉淀",
+  "domain": "健身教练",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 237,
+  "name": "kele_innov_237_fitness_case",
+  "title": "健身教练案例包装",
+  "domain": "健身教练",
+  "task": "案例包装"
+ },
+ {
+  "n": 238,
+  "name": "kele_innov_238_fitness_followup",
+  "title": "健身教练跟进提醒",
+  "domain": "健身教练",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 239,
+  "name": "kele_innov_239_fitness_cost",
+  "title": "健身教练成本核算",
+  "domain": "健身教练",
+  "task": "成本核算"
+ },
+ {
+  "n": 240,
+  "name": "kele_innov_240_fitness_publish",
+  "title": "健身教练发布清单",
+  "domain": "健身教练",
+  "task": "发布清单"
+ },
+ {
+  "n": 241,
+  "name": "kele_innov_241_realestate_clarify",
+  "title": "房产中介需求澄清",
+  "domain": "房产中介",
+  "task": "需求澄清"
+ },
+ {
+  "n": 242,
+  "name": "kele_innov_242_realestate_spec",
+  "title": "房产中介规格编写",
+  "domain": "房产中介",
+  "task": "规格编写"
+ },
+ {
+  "n": 243,
+  "name": "kele_innov_243_realestate_quote",
+  "title": "房产中介报价估算",
+  "domain": "房产中介",
+  "task": "报价估算"
+ },
+ {
+  "n": 244,
+  "name": "kele_innov_244_realestate_schedule",
+  "title": "房产中介排期计划",
+  "domain": "房产中介",
+  "task": "排期计划"
+ },
+ {
+  "n": 245,
+  "name": "kele_innov_245_realestate_materials",
+  "title": "房产中介素材清单",
+  "domain": "房产中介",
+  "task": "素材清单"
+ },
+ {
+  "n": 246,
+  "name": "kele_innov_246_realestate_draft",
+  "title": "房产中介初稿生成",
+  "domain": "房产中介",
+  "task": "初稿生成"
+ },
+ {
+  "n": 247,
+  "name": "kele_innov_247_realestate_qc",
+  "title": "房产中介质量检查",
+  "domain": "房产中介",
+  "task": "质量检查"
+ },
+ {
+  "n": 248,
+  "name": "kele_innov_248_realestate_accept",
+  "title": "房产中介证据验收",
+  "domain": "房产中介",
+  "task": "证据验收"
+ },
+ {
+  "n": 249,
+  "name": "kele_innov_249_realestate_communicate",
+  "title": "房产中介客户沟通",
+  "domain": "房产中介",
+  "task": "客户沟通"
+ },
+ {
+  "n": 250,
+  "name": "kele_innov_250_realestate_deliver",
+  "title": "房产中介交付打包",
+  "domain": "房产中介",
+  "task": "交付打包"
+ },
+ {
+  "n": 251,
+  "name": "kele_innov_251_realestate_review",
+  "title": "房产中介复盘改进",
+  "domain": "房产中介",
+  "task": "复盘改进"
+ },
+ {
+  "n": 252,
+  "name": "kele_innov_252_realestate_risk",
+  "title": "房产中介风险排查",
+  "domain": "房产中介",
+  "task": "风险排查"
+ },
+ {
+  "n": 253,
+  "name": "kele_innov_253_realestate_data_review",
+  "title": "房产中介数据复盘",
+  "domain": "房产中介",
+  "task": "数据复盘"
+ },
+ {
+  "n": 254,
+  "name": "kele_innov_254_realestate_copy",
+  "title": "房产中介文案优化",
+  "domain": "房产中介",
+  "task": "文案优化"
+ },
+ {
+  "n": 255,
+  "name": "kele_innov_255_realestate_automation",
+  "title": "房产中介流程自动化",
+  "domain": "房产中介",
+  "task": "流程自动化"
+ },
+ {
+  "n": 256,
+  "name": "kele_innov_256_realestate_template",
+  "title": "房产中介模板沉淀",
+  "domain": "房产中介",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 257,
+  "name": "kele_innov_257_realestate_case",
+  "title": "房产中介案例包装",
+  "domain": "房产中介",
+  "task": "案例包装"
+ },
+ {
+  "n": 258,
+  "name": "kele_innov_258_realestate_followup",
+  "title": "房产中介跟进提醒",
+  "domain": "房产中介",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 259,
+  "name": "kele_innov_259_realestate_cost",
+  "title": "房产中介成本核算",
+  "domain": "房产中介",
+  "task": "成本核算"
+ },
+ {
+  "n": 260,
+  "name": "kele_innov_260_realestate_publish",
+  "title": "房产中介发布清单",
+  "domain": "房产中介",
+  "task": "发布清单"
+ },
+ {
+  "n": 261,
+  "name": "kele_innov_261_auto_clarify",
+  "title": "汽车服务需求澄清",
+  "domain": "汽车服务",
+  "task": "需求澄清"
+ },
+ {
+  "n": 262,
+  "name": "kele_innov_262_auto_spec",
+  "title": "汽车服务规格编写",
+  "domain": "汽车服务",
+  "task": "规格编写"
+ },
+ {
+  "n": 263,
+  "name": "kele_innov_263_auto_quote",
+  "title": "汽车服务报价估算",
+  "domain": "汽车服务",
+  "task": "报价估算"
+ },
+ {
+  "n": 264,
+  "name": "kele_innov_264_auto_schedule",
+  "title": "汽车服务排期计划",
+  "domain": "汽车服务",
+  "task": "排期计划"
+ },
+ {
+  "n": 265,
+  "name": "kele_innov_265_auto_materials",
+  "title": "汽车服务素材清单",
+  "domain": "汽车服务",
+  "task": "素材清单"
+ },
+ {
+  "n": 266,
+  "name": "kele_innov_266_auto_draft",
+  "title": "汽车服务初稿生成",
+  "domain": "汽车服务",
+  "task": "初稿生成"
+ },
+ {
+  "n": 267,
+  "name": "kele_innov_267_auto_qc",
+  "title": "汽车服务质量检查",
+  "domain": "汽车服务",
+  "task": "质量检查"
+ },
+ {
+  "n": 268,
+  "name": "kele_innov_268_auto_accept",
+  "title": "汽车服务证据验收",
+  "domain": "汽车服务",
+  "task": "证据验收"
+ },
+ {
+  "n": 269,
+  "name": "kele_innov_269_auto_communicate",
+  "title": "汽车服务客户沟通",
+  "domain": "汽车服务",
+  "task": "客户沟通"
+ },
+ {
+  "n": 270,
+  "name": "kele_innov_270_auto_deliver",
+  "title": "汽车服务交付打包",
+  "domain": "汽车服务",
+  "task": "交付打包"
+ },
+ {
+  "n": 271,
+  "name": "kele_innov_271_auto_review",
+  "title": "汽车服务复盘改进",
+  "domain": "汽车服务",
+  "task": "复盘改进"
+ },
+ {
+  "n": 272,
+  "name": "kele_innov_272_auto_risk",
+  "title": "汽车服务风险排查",
+  "domain": "汽车服务",
+  "task": "风险排查"
+ },
+ {
+  "n": 273,
+  "name": "kele_innov_273_auto_data_review",
+  "title": "汽车服务数据复盘",
+  "domain": "汽车服务",
+  "task": "数据复盘"
+ },
+ {
+  "n": 274,
+  "name": "kele_innov_274_auto_copy",
+  "title": "汽车服务文案优化",
+  "domain": "汽车服务",
+  "task": "文案优化"
+ },
+ {
+  "n": 275,
+  "name": "kele_innov_275_auto_automation",
+  "title": "汽车服务流程自动化",
+  "domain": "汽车服务",
+  "task": "流程自动化"
+ },
+ {
+  "n": 276,
+  "name": "kele_innov_276_auto_template",
+  "title": "汽车服务模板沉淀",
+  "domain": "汽车服务",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 277,
+  "name": "kele_innov_277_auto_case",
+  "title": "汽车服务案例包装",
+  "domain": "汽车服务",
+  "task": "案例包装"
+ },
+ {
+  "n": 278,
+  "name": "kele_innov_278_auto_followup",
+  "title": "汽车服务跟进提醒",
+  "domain": "汽车服务",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 279,
+  "name": "kele_innov_279_auto_cost",
+  "title": "汽车服务成本核算",
+  "domain": "汽车服务",
+  "task": "成本核算"
+ },
+ {
+  "n": 280,
+  "name": "kele_innov_280_auto_publish",
+  "title": "汽车服务发布清单",
+  "domain": "汽车服务",
+  "task": "发布清单"
+ },
+ {
+  "n": 281,
+  "name": "kele_innov_281_education_clarify",
+  "title": "教育培训需求澄清",
+  "domain": "教育培训",
+  "task": "需求澄清"
+ },
+ {
+  "n": 282,
+  "name": "kele_innov_282_education_spec",
+  "title": "教育培训规格编写",
+  "domain": "教育培训",
+  "task": "规格编写"
+ },
+ {
+  "n": 283,
+  "name": "kele_innov_283_education_quote",
+  "title": "教育培训报价估算",
+  "domain": "教育培训",
+  "task": "报价估算"
+ },
+ {
+  "n": 284,
+  "name": "kele_innov_284_education_schedule",
+  "title": "教育培训排期计划",
+  "domain": "教育培训",
+  "task": "排期计划"
+ },
+ {
+  "n": 285,
+  "name": "kele_innov_285_education_materials",
+  "title": "教育培训素材清单",
+  "domain": "教育培训",
+  "task": "素材清单"
+ },
+ {
+  "n": 286,
+  "name": "kele_innov_286_education_draft",
+  "title": "教育培训初稿生成",
+  "domain": "教育培训",
+  "task": "初稿生成"
+ },
+ {
+  "n": 287,
+  "name": "kele_innov_287_education_qc",
+  "title": "教育培训质量检查",
+  "domain": "教育培训",
+  "task": "质量检查"
+ },
+ {
+  "n": 288,
+  "name": "kele_innov_288_education_accept",
+  "title": "教育培训证据验收",
+  "domain": "教育培训",
+  "task": "证据验收"
+ },
+ {
+  "n": 289,
+  "name": "kele_innov_289_education_communicate",
+  "title": "教育培训客户沟通",
+  "domain": "教育培训",
+  "task": "客户沟通"
+ },
+ {
+  "n": 290,
+  "name": "kele_innov_290_education_deliver",
+  "title": "教育培训交付打包",
+  "domain": "教育培训",
+  "task": "交付打包"
+ },
+ {
+  "n": 291,
+  "name": "kele_innov_291_education_review",
+  "title": "教育培训复盘改进",
+  "domain": "教育培训",
+  "task": "复盘改进"
+ },
+ {
+  "n": 292,
+  "name": "kele_innov_292_education_risk",
+  "title": "教育培训风险排查",
+  "domain": "教育培训",
+  "task": "风险排查"
+ },
+ {
+  "n": 293,
+  "name": "kele_innov_293_education_data_review",
+  "title": "教育培训数据复盘",
+  "domain": "教育培训",
+  "task": "数据复盘"
+ },
+ {
+  "n": 294,
+  "name": "kele_innov_294_education_copy",
+  "title": "教育培训文案优化",
+  "domain": "教育培训",
+  "task": "文案优化"
+ },
+ {
+  "n": 295,
+  "name": "kele_innov_295_education_automation",
+  "title": "教育培训流程自动化",
+  "domain": "教育培训",
+  "task": "流程自动化"
+ },
+ {
+  "n": 296,
+  "name": "kele_innov_296_education_template",
+  "title": "教育培训模板沉淀",
+  "domain": "教育培训",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 297,
+  "name": "kele_innov_297_education_case",
+  "title": "教育培训案例包装",
+  "domain": "教育培训",
+  "task": "案例包装"
+ },
+ {
+  "n": 298,
+  "name": "kele_innov_298_education_followup",
+  "title": "教育培训跟进提醒",
+  "domain": "教育培训",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 299,
+  "name": "kele_innov_299_education_cost",
+  "title": "教育培训成本核算",
+  "domain": "教育培训",
+  "task": "成本核算"
+ },
+ {
+  "n": 300,
+  "name": "kele_innov_300_education_publish",
+  "title": "教育培训发布清单",
+  "domain": "教育培训",
+  "task": "发布清单"
+ },
+ {
+  "n": 301,
+  "name": "kele_innov_301_baby_clarify",
+  "title": "母婴零售需求澄清",
+  "domain": "母婴零售",
+  "task": "需求澄清"
+ },
+ {
+  "n": 302,
+  "name": "kele_innov_302_baby_spec",
+  "title": "母婴零售规格编写",
+  "domain": "母婴零售",
+  "task": "规格编写"
+ },
+ {
+  "n": 303,
+  "name": "kele_innov_303_baby_quote",
+  "title": "母婴零售报价估算",
+  "domain": "母婴零售",
+  "task": "报价估算"
+ },
+ {
+  "n": 304,
+  "name": "kele_innov_304_baby_schedule",
+  "title": "母婴零售排期计划",
+  "domain": "母婴零售",
+  "task": "排期计划"
+ },
+ {
+  "n": 305,
+  "name": "kele_innov_305_baby_materials",
+  "title": "母婴零售素材清单",
+  "domain": "母婴零售",
+  "task": "素材清单"
+ },
+ {
+  "n": 306,
+  "name": "kele_innov_306_baby_draft",
+  "title": "母婴零售初稿生成",
+  "domain": "母婴零售",
+  "task": "初稿生成"
+ },
+ {
+  "n": 307,
+  "name": "kele_innov_307_baby_qc",
+  "title": "母婴零售质量检查",
+  "domain": "母婴零售",
+  "task": "质量检查"
+ },
+ {
+  "n": 308,
+  "name": "kele_innov_308_baby_accept",
+  "title": "母婴零售证据验收",
+  "domain": "母婴零售",
+  "task": "证据验收"
+ },
+ {
+  "n": 309,
+  "name": "kele_innov_309_baby_communicate",
+  "title": "母婴零售客户沟通",
+  "domain": "母婴零售",
+  "task": "客户沟通"
+ },
+ {
+  "n": 310,
+  "name": "kele_innov_310_baby_deliver",
+  "title": "母婴零售交付打包",
+  "domain": "母婴零售",
+  "task": "交付打包"
+ },
+ {
+  "n": 311,
+  "name": "kele_innov_311_baby_review",
+  "title": "母婴零售复盘改进",
+  "domain": "母婴零售",
+  "task": "复盘改进"
+ },
+ {
+  "n": 312,
+  "name": "kele_innov_312_baby_risk",
+  "title": "母婴零售风险排查",
+  "domain": "母婴零售",
+  "task": "风险排查"
+ },
+ {
+  "n": 313,
+  "name": "kele_innov_313_baby_data_review",
+  "title": "母婴零售数据复盘",
+  "domain": "母婴零售",
+  "task": "数据复盘"
+ },
+ {
+  "n": 314,
+  "name": "kele_innov_314_baby_copy",
+  "title": "母婴零售文案优化",
+  "domain": "母婴零售",
+  "task": "文案优化"
+ },
+ {
+  "n": 315,
+  "name": "kele_innov_315_baby_automation",
+  "title": "母婴零售流程自动化",
+  "domain": "母婴零售",
+  "task": "流程自动化"
+ },
+ {
+  "n": 316,
+  "name": "kele_innov_316_baby_template",
+  "title": "母婴零售模板沉淀",
+  "domain": "母婴零售",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 317,
+  "name": "kele_innov_317_baby_case",
+  "title": "母婴零售案例包装",
+  "domain": "母婴零售",
+  "task": "案例包装"
+ },
+ {
+  "n": 318,
+  "name": "kele_innov_318_baby_followup",
+  "title": "母婴零售跟进提醒",
+  "domain": "母婴零售",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 319,
+  "name": "kele_innov_319_baby_cost",
+  "title": "母婴零售成本核算",
+  "domain": "母婴零售",
+  "task": "成本核算"
+ },
+ {
+  "n": 320,
+  "name": "kele_innov_320_baby_publish",
+  "title": "母婴零售发布清单",
+  "domain": "母婴零售",
+  "task": "发布清单"
+ },
+ {
+  "n": 321,
+  "name": "kele_innov_321_pet_clarify",
+  "title": "宠物服务需求澄清",
+  "domain": "宠物服务",
+  "task": "需求澄清"
+ },
+ {
+  "n": 322,
+  "name": "kele_innov_322_pet_spec",
+  "title": "宠物服务规格编写",
+  "domain": "宠物服务",
+  "task": "规格编写"
+ },
+ {
+  "n": 323,
+  "name": "kele_innov_323_pet_quote",
+  "title": "宠物服务报价估算",
+  "domain": "宠物服务",
+  "task": "报价估算"
+ },
+ {
+  "n": 324,
+  "name": "kele_innov_324_pet_schedule",
+  "title": "宠物服务排期计划",
+  "domain": "宠物服务",
+  "task": "排期计划"
+ },
+ {
+  "n": 325,
+  "name": "kele_innov_325_pet_materials",
+  "title": "宠物服务素材清单",
+  "domain": "宠物服务",
+  "task": "素材清单"
+ },
+ {
+  "n": 326,
+  "name": "kele_innov_326_pet_draft",
+  "title": "宠物服务初稿生成",
+  "domain": "宠物服务",
+  "task": "初稿生成"
+ },
+ {
+  "n": 327,
+  "name": "kele_innov_327_pet_qc",
+  "title": "宠物服务质量检查",
+  "domain": "宠物服务",
+  "task": "质量检查"
+ },
+ {
+  "n": 328,
+  "name": "kele_innov_328_pet_accept",
+  "title": "宠物服务证据验收",
+  "domain": "宠物服务",
+  "task": "证据验收"
+ },
+ {
+  "n": 329,
+  "name": "kele_innov_329_pet_communicate",
+  "title": "宠物服务客户沟通",
+  "domain": "宠物服务",
+  "task": "客户沟通"
+ },
+ {
+  "n": 330,
+  "name": "kele_innov_330_pet_deliver",
+  "title": "宠物服务交付打包",
+  "domain": "宠物服务",
+  "task": "交付打包"
+ },
+ {
+  "n": 331,
+  "name": "kele_innov_331_pet_review",
+  "title": "宠物服务复盘改进",
+  "domain": "宠物服务",
+  "task": "复盘改进"
+ },
+ {
+  "n": 332,
+  "name": "kele_innov_332_pet_risk",
+  "title": "宠物服务风险排查",
+  "domain": "宠物服务",
+  "task": "风险排查"
+ },
+ {
+  "n": 333,
+  "name": "kele_innov_333_pet_data_review",
+  "title": "宠物服务数据复盘",
+  "domain": "宠物服务",
+  "task": "数据复盘"
+ },
+ {
+  "n": 334,
+  "name": "kele_innov_334_pet_copy",
+  "title": "宠物服务文案优化",
+  "domain": "宠物服务",
+  "task": "文案优化"
+ },
+ {
+  "n": 335,
+  "name": "kele_innov_335_pet_automation",
+  "title": "宠物服务流程自动化",
+  "domain": "宠物服务",
+  "task": "流程自动化"
+ },
+ {
+  "n": 336,
+  "name": "kele_innov_336_pet_template",
+  "title": "宠物服务模板沉淀",
+  "domain": "宠物服务",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 337,
+  "name": "kele_innov_337_pet_case",
+  "title": "宠物服务案例包装",
+  "domain": "宠物服务",
+  "task": "案例包装"
+ },
+ {
+  "n": 338,
+  "name": "kele_innov_338_pet_followup",
+  "title": "宠物服务跟进提醒",
+  "domain": "宠物服务",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 339,
+  "name": "kele_innov_339_pet_cost",
+  "title": "宠物服务成本核算",
+  "domain": "宠物服务",
+  "task": "成本核算"
+ },
+ {
+  "n": 340,
+  "name": "kele_innov_340_pet_publish",
+  "title": "宠物服务发布清单",
+  "domain": "宠物服务",
+  "task": "发布清单"
+ },
+ {
+  "n": 341,
+  "name": "kele_innov_341_housekeeping_clarify",
+  "title": "家政保洁需求澄清",
+  "domain": "家政保洁",
+  "task": "需求澄清"
+ },
+ {
+  "n": 342,
+  "name": "kele_innov_342_housekeeping_spec",
+  "title": "家政保洁规格编写",
+  "domain": "家政保洁",
+  "task": "规格编写"
+ },
+ {
+  "n": 343,
+  "name": "kele_innov_343_housekeeping_quote",
+  "title": "家政保洁报价估算",
+  "domain": "家政保洁",
+  "task": "报价估算"
+ },
+ {
+  "n": 344,
+  "name": "kele_innov_344_housekeeping_schedule",
+  "title": "家政保洁排期计划",
+  "domain": "家政保洁",
+  "task": "排期计划"
+ },
+ {
+  "n": 345,
+  "name": "kele_innov_345_housekeeping_materials",
+  "title": "家政保洁素材清单",
+  "domain": "家政保洁",
+  "task": "素材清单"
+ },
+ {
+  "n": 346,
+  "name": "kele_innov_346_housekeeping_draft",
+  "title": "家政保洁初稿生成",
+  "domain": "家政保洁",
+  "task": "初稿生成"
+ },
+ {
+  "n": 347,
+  "name": "kele_innov_347_housekeeping_qc",
+  "title": "家政保洁质量检查",
+  "domain": "家政保洁",
+  "task": "质量检查"
+ },
+ {
+  "n": 348,
+  "name": "kele_innov_348_housekeeping_accept",
+  "title": "家政保洁证据验收",
+  "domain": "家政保洁",
+  "task": "证据验收"
+ },
+ {
+  "n": 349,
+  "name": "kele_innov_349_housekeeping_communicate",
+  "title": "家政保洁客户沟通",
+  "domain": "家政保洁",
+  "task": "客户沟通"
+ },
+ {
+  "n": 350,
+  "name": "kele_innov_350_housekeeping_deliver",
+  "title": "家政保洁交付打包",
+  "domain": "家政保洁",
+  "task": "交付打包"
+ },
+ {
+  "n": 351,
+  "name": "kele_innov_351_housekeeping_review",
+  "title": "家政保洁复盘改进",
+  "domain": "家政保洁",
+  "task": "复盘改进"
+ },
+ {
+  "n": 352,
+  "name": "kele_innov_352_housekeeping_risk",
+  "title": "家政保洁风险排查",
+  "domain": "家政保洁",
+  "task": "风险排查"
+ },
+ {
+  "n": 353,
+  "name": "kele_innov_353_housekeeping_data_review",
+  "title": "家政保洁数据复盘",
+  "domain": "家政保洁",
+  "task": "数据复盘"
+ },
+ {
+  "n": 354,
+  "name": "kele_innov_354_housekeeping_copy",
+  "title": "家政保洁文案优化",
+  "domain": "家政保洁",
+  "task": "文案优化"
+ },
+ {
+  "n": 355,
+  "name": "kele_innov_355_housekeeping_automation",
+  "title": "家政保洁流程自动化",
+  "domain": "家政保洁",
+  "task": "流程自动化"
+ },
+ {
+  "n": 356,
+  "name": "kele_innov_356_housekeeping_template",
+  "title": "家政保洁模板沉淀",
+  "domain": "家政保洁",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 357,
+  "name": "kele_innov_357_housekeeping_case",
+  "title": "家政保洁案例包装",
+  "domain": "家政保洁",
+  "task": "案例包装"
+ },
+ {
+  "n": 358,
+  "name": "kele_innov_358_housekeeping_followup",
+  "title": "家政保洁跟进提醒",
+  "domain": "家政保洁",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 359,
+  "name": "kele_innov_359_housekeeping_cost",
+  "title": "家政保洁成本核算",
+  "domain": "家政保洁",
+  "task": "成本核算"
+ },
+ {
+  "n": 360,
+  "name": "kele_innov_360_housekeeping_publish",
+  "title": "家政保洁发布清单",
+  "domain": "家政保洁",
+  "task": "发布清单"
+ },
+ {
+  "n": 361,
+  "name": "kele_innov_361_renovation_clarify",
+  "title": "装修建材需求澄清",
+  "domain": "装修建材",
+  "task": "需求澄清"
+ },
+ {
+  "n": 362,
+  "name": "kele_innov_362_renovation_spec",
+  "title": "装修建材规格编写",
+  "domain": "装修建材",
+  "task": "规格编写"
+ },
+ {
+  "n": 363,
+  "name": "kele_innov_363_renovation_quote",
+  "title": "装修建材报价估算",
+  "domain": "装修建材",
+  "task": "报价估算"
+ },
+ {
+  "n": 364,
+  "name": "kele_innov_364_renovation_schedule",
+  "title": "装修建材排期计划",
+  "domain": "装修建材",
+  "task": "排期计划"
+ },
+ {
+  "n": 365,
+  "name": "kele_innov_365_renovation_materials",
+  "title": "装修建材素材清单",
+  "domain": "装修建材",
+  "task": "素材清单"
+ },
+ {
+  "n": 366,
+  "name": "kele_innov_366_renovation_draft",
+  "title": "装修建材初稿生成",
+  "domain": "装修建材",
+  "task": "初稿生成"
+ },
+ {
+  "n": 367,
+  "name": "kele_innov_367_renovation_qc",
+  "title": "装修建材质量检查",
+  "domain": "装修建材",
+  "task": "质量检查"
+ },
+ {
+  "n": 368,
+  "name": "kele_innov_368_renovation_accept",
+  "title": "装修建材证据验收",
+  "domain": "装修建材",
+  "task": "证据验收"
+ },
+ {
+  "n": 369,
+  "name": "kele_innov_369_renovation_communicate",
+  "title": "装修建材客户沟通",
+  "domain": "装修建材",
+  "task": "客户沟通"
+ },
+ {
+  "n": 370,
+  "name": "kele_innov_370_renovation_deliver",
+  "title": "装修建材交付打包",
+  "domain": "装修建材",
+  "task": "交付打包"
+ },
+ {
+  "n": 371,
+  "name": "kele_innov_371_renovation_review",
+  "title": "装修建材复盘改进",
+  "domain": "装修建材",
+  "task": "复盘改进"
+ },
+ {
+  "n": 372,
+  "name": "kele_innov_372_renovation_risk",
+  "title": "装修建材风险排查",
+  "domain": "装修建材",
+  "task": "风险排查"
+ },
+ {
+  "n": 373,
+  "name": "kele_innov_373_renovation_data_review",
+  "title": "装修建材数据复盘",
+  "domain": "装修建材",
+  "task": "数据复盘"
+ },
+ {
+  "n": 374,
+  "name": "kele_innov_374_renovation_copy",
+  "title": "装修建材文案优化",
+  "domain": "装修建材",
+  "task": "文案优化"
+ },
+ {
+  "n": 375,
+  "name": "kele_innov_375_renovation_automation",
+  "title": "装修建材流程自动化",
+  "domain": "装修建材",
+  "task": "流程自动化"
+ },
+ {
+  "n": 376,
+  "name": "kele_innov_376_renovation_template",
+  "title": "装修建材模板沉淀",
+  "domain": "装修建材",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 377,
+  "name": "kele_innov_377_renovation_case",
+  "title": "装修建材案例包装",
+  "domain": "装修建材",
+  "task": "案例包装"
+ },
+ {
+  "n": 378,
+  "name": "kele_innov_378_renovation_followup",
+  "title": "装修建材跟进提醒",
+  "domain": "装修建材",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 379,
+  "name": "kele_innov_379_renovation_cost",
+  "title": "装修建材成本核算",
+  "domain": "装修建材",
+  "task": "成本核算"
+ },
+ {
+  "n": 380,
+  "name": "kele_innov_380_renovation_publish",
+  "title": "装修建材发布清单",
+  "domain": "装修建材",
+  "task": "发布清单"
+ },
+ {
+  "n": 381,
+  "name": "kele_innov_381_fashion_clarify",
+  "title": "服装零售需求澄清",
+  "domain": "服装零售",
+  "task": "需求澄清"
+ },
+ {
+  "n": 382,
+  "name": "kele_innov_382_fashion_spec",
+  "title": "服装零售规格编写",
+  "domain": "服装零售",
+  "task": "规格编写"
+ },
+ {
+  "n": 383,
+  "name": "kele_innov_383_fashion_quote",
+  "title": "服装零售报价估算",
+  "domain": "服装零售",
+  "task": "报价估算"
+ },
+ {
+  "n": 384,
+  "name": "kele_innov_384_fashion_schedule",
+  "title": "服装零售排期计划",
+  "domain": "服装零售",
+  "task": "排期计划"
+ },
+ {
+  "n": 385,
+  "name": "kele_innov_385_fashion_materials",
+  "title": "服装零售素材清单",
+  "domain": "服装零售",
+  "task": "素材清单"
+ },
+ {
+  "n": 386,
+  "name": "kele_innov_386_fashion_draft",
+  "title": "服装零售初稿生成",
+  "domain": "服装零售",
+  "task": "初稿生成"
+ },
+ {
+  "n": 387,
+  "name": "kele_innov_387_fashion_qc",
+  "title": "服装零售质量检查",
+  "domain": "服装零售",
+  "task": "质量检查"
+ },
+ {
+  "n": 388,
+  "name": "kele_innov_388_fashion_accept",
+  "title": "服装零售证据验收",
+  "domain": "服装零售",
+  "task": "证据验收"
+ },
+ {
+  "n": 389,
+  "name": "kele_innov_389_fashion_communicate",
+  "title": "服装零售客户沟通",
+  "domain": "服装零售",
+  "task": "客户沟通"
+ },
+ {
+  "n": 390,
+  "name": "kele_innov_390_fashion_deliver",
+  "title": "服装零售交付打包",
+  "domain": "服装零售",
+  "task": "交付打包"
+ },
+ {
+  "n": 391,
+  "name": "kele_innov_391_fashion_review",
+  "title": "服装零售复盘改进",
+  "domain": "服装零售",
+  "task": "复盘改进"
+ },
+ {
+  "n": 392,
+  "name": "kele_innov_392_fashion_risk",
+  "title": "服装零售风险排查",
+  "domain": "服装零售",
+  "task": "风险排查"
+ },
+ {
+  "n": 393,
+  "name": "kele_innov_393_fashion_data_review",
+  "title": "服装零售数据复盘",
+  "domain": "服装零售",
+  "task": "数据复盘"
+ },
+ {
+  "n": 394,
+  "name": "kele_innov_394_fashion_copy",
+  "title": "服装零售文案优化",
+  "domain": "服装零售",
+  "task": "文案优化"
+ },
+ {
+  "n": 395,
+  "name": "kele_innov_395_fashion_automation",
+  "title": "服装零售流程自动化",
+  "domain": "服装零售",
+  "task": "流程自动化"
+ },
+ {
+  "n": 396,
+  "name": "kele_innov_396_fashion_template",
+  "title": "服装零售模板沉淀",
+  "domain": "服装零售",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 397,
+  "name": "kele_innov_397_fashion_case",
+  "title": "服装零售案例包装",
+  "domain": "服装零售",
+  "task": "案例包装"
+ },
+ {
+  "n": 398,
+  "name": "kele_innov_398_fashion_followup",
+  "title": "服装零售跟进提醒",
+  "domain": "服装零售",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 399,
+  "name": "kele_innov_399_fashion_cost",
+  "title": "服装零售成本核算",
+  "domain": "服装零售",
+  "task": "成本核算"
+ },
+ {
+  "n": 400,
+  "name": "kele_innov_400_fashion_publish",
+  "title": "服装零售发布清单",
+  "domain": "服装零售",
+  "task": "发布清单"
+ },
+ {
+  "n": 401,
+  "name": "kele_innov_401_jewelry_clarify",
+  "title": "珠宝饰品需求澄清",
+  "domain": "珠宝饰品",
+  "task": "需求澄清"
+ },
+ {
+  "n": 402,
+  "name": "kele_innov_402_jewelry_spec",
+  "title": "珠宝饰品规格编写",
+  "domain": "珠宝饰品",
+  "task": "规格编写"
+ },
+ {
+  "n": 403,
+  "name": "kele_innov_403_jewelry_quote",
+  "title": "珠宝饰品报价估算",
+  "domain": "珠宝饰品",
+  "task": "报价估算"
+ },
+ {
+  "n": 404,
+  "name": "kele_innov_404_jewelry_schedule",
+  "title": "珠宝饰品排期计划",
+  "domain": "珠宝饰品",
+  "task": "排期计划"
+ },
+ {
+  "n": 405,
+  "name": "kele_innov_405_jewelry_materials",
+  "title": "珠宝饰品素材清单",
+  "domain": "珠宝饰品",
+  "task": "素材清单"
+ },
+ {
+  "n": 406,
+  "name": "kele_innov_406_jewelry_draft",
+  "title": "珠宝饰品初稿生成",
+  "domain": "珠宝饰品",
+  "task": "初稿生成"
+ },
+ {
+  "n": 407,
+  "name": "kele_innov_407_jewelry_qc",
+  "title": "珠宝饰品质量检查",
+  "domain": "珠宝饰品",
+  "task": "质量检查"
+ },
+ {
+  "n": 408,
+  "name": "kele_innov_408_jewelry_accept",
+  "title": "珠宝饰品证据验收",
+  "domain": "珠宝饰品",
+  "task": "证据验收"
+ },
+ {
+  "n": 409,
+  "name": "kele_innov_409_jewelry_communicate",
+  "title": "珠宝饰品客户沟通",
+  "domain": "珠宝饰品",
+  "task": "客户沟通"
+ },
+ {
+  "n": 410,
+  "name": "kele_innov_410_jewelry_deliver",
+  "title": "珠宝饰品交付打包",
+  "domain": "珠宝饰品",
+  "task": "交付打包"
+ },
+ {
+  "n": 411,
+  "name": "kele_innov_411_jewelry_review",
+  "title": "珠宝饰品复盘改进",
+  "domain": "珠宝饰品",
+  "task": "复盘改进"
+ },
+ {
+  "n": 412,
+  "name": "kele_innov_412_jewelry_risk",
+  "title": "珠宝饰品风险排查",
+  "domain": "珠宝饰品",
+  "task": "风险排查"
+ },
+ {
+  "n": 413,
+  "name": "kele_innov_413_jewelry_data_review",
+  "title": "珠宝饰品数据复盘",
+  "domain": "珠宝饰品",
+  "task": "数据复盘"
+ },
+ {
+  "n": 414,
+  "name": "kele_innov_414_jewelry_copy",
+  "title": "珠宝饰品文案优化",
+  "domain": "珠宝饰品",
+  "task": "文案优化"
+ },
+ {
+  "n": 415,
+  "name": "kele_innov_415_jewelry_automation",
+  "title": "珠宝饰品流程自动化",
+  "domain": "珠宝饰品",
+  "task": "流程自动化"
+ },
+ {
+  "n": 416,
+  "name": "kele_innov_416_jewelry_template",
+  "title": "珠宝饰品模板沉淀",
+  "domain": "珠宝饰品",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 417,
+  "name": "kele_innov_417_jewelry_case",
+  "title": "珠宝饰品案例包装",
+  "domain": "珠宝饰品",
+  "task": "案例包装"
+ },
+ {
+  "n": 418,
+  "name": "kele_innov_418_jewelry_followup",
+  "title": "珠宝饰品跟进提醒",
+  "domain": "珠宝饰品",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 419,
+  "name": "kele_innov_419_jewelry_cost",
+  "title": "珠宝饰品成本核算",
+  "domain": "珠宝饰品",
+  "task": "成本核算"
+ },
+ {
+  "n": 420,
+  "name": "kele_innov_420_jewelry_publish",
+  "title": "珠宝饰品发布清单",
+  "domain": "珠宝饰品",
+  "task": "发布清单"
+ },
+ {
+  "n": 421,
+  "name": "kele_innov_421_cafe_clarify",
+  "title": "咖啡茶饮需求澄清",
+  "domain": "咖啡茶饮",
+  "task": "需求澄清"
+ },
+ {
+  "n": 422,
+  "name": "kele_innov_422_cafe_spec",
+  "title": "咖啡茶饮规格编写",
+  "domain": "咖啡茶饮",
+  "task": "规格编写"
+ },
+ {
+  "n": 423,
+  "name": "kele_innov_423_cafe_quote",
+  "title": "咖啡茶饮报价估算",
+  "domain": "咖啡茶饮",
+  "task": "报价估算"
+ },
+ {
+  "n": 424,
+  "name": "kele_innov_424_cafe_schedule",
+  "title": "咖啡茶饮排期计划",
+  "domain": "咖啡茶饮",
+  "task": "排期计划"
+ },
+ {
+  "n": 425,
+  "name": "kele_innov_425_cafe_materials",
+  "title": "咖啡茶饮素材清单",
+  "domain": "咖啡茶饮",
+  "task": "素材清单"
+ },
+ {
+  "n": 426,
+  "name": "kele_innov_426_cafe_draft",
+  "title": "咖啡茶饮初稿生成",
+  "domain": "咖啡茶饮",
+  "task": "初稿生成"
+ },
+ {
+  "n": 427,
+  "name": "kele_innov_427_cafe_qc",
+  "title": "咖啡茶饮质量检查",
+  "domain": "咖啡茶饮",
+  "task": "质量检查"
+ },
+ {
+  "n": 428,
+  "name": "kele_innov_428_cafe_accept",
+  "title": "咖啡茶饮证据验收",
+  "domain": "咖啡茶饮",
+  "task": "证据验收"
+ },
+ {
+  "n": 429,
+  "name": "kele_innov_429_cafe_communicate",
+  "title": "咖啡茶饮客户沟通",
+  "domain": "咖啡茶饮",
+  "task": "客户沟通"
+ },
+ {
+  "n": 430,
+  "name": "kele_innov_430_cafe_deliver",
+  "title": "咖啡茶饮交付打包",
+  "domain": "咖啡茶饮",
+  "task": "交付打包"
+ },
+ {
+  "n": 431,
+  "name": "kele_innov_431_cafe_review",
+  "title": "咖啡茶饮复盘改进",
+  "domain": "咖啡茶饮",
+  "task": "复盘改进"
+ },
+ {
+  "n": 432,
+  "name": "kele_innov_432_cafe_risk",
+  "title": "咖啡茶饮风险排查",
+  "domain": "咖啡茶饮",
+  "task": "风险排查"
+ },
+ {
+  "n": 433,
+  "name": "kele_innov_433_cafe_data_review",
+  "title": "咖啡茶饮数据复盘",
+  "domain": "咖啡茶饮",
+  "task": "数据复盘"
+ },
+ {
+  "n": 434,
+  "name": "kele_innov_434_cafe_copy",
+  "title": "咖啡茶饮文案优化",
+  "domain": "咖啡茶饮",
+  "task": "文案优化"
+ },
+ {
+  "n": 435,
+  "name": "kele_innov_435_cafe_automation",
+  "title": "咖啡茶饮流程自动化",
+  "domain": "咖啡茶饮",
+  "task": "流程自动化"
+ },
+ {
+  "n": 436,
+  "name": "kele_innov_436_cafe_template",
+  "title": "咖啡茶饮模板沉淀",
+  "domain": "咖啡茶饮",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 437,
+  "name": "kele_innov_437_cafe_case",
+  "title": "咖啡茶饮案例包装",
+  "domain": "咖啡茶饮",
+  "task": "案例包装"
+ },
+ {
+  "n": 438,
+  "name": "kele_innov_438_cafe_followup",
+  "title": "咖啡茶饮跟进提醒",
+  "domain": "咖啡茶饮",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 439,
+  "name": "kele_innov_439_cafe_cost",
+  "title": "咖啡茶饮成本核算",
+  "domain": "咖啡茶饮",
+  "task": "成本核算"
+ },
+ {
+  "n": 440,
+  "name": "kele_innov_440_cafe_publish",
+  "title": "咖啡茶饮发布清单",
+  "domain": "咖啡茶饮",
+  "task": "发布清单"
+ },
+ {
+  "n": 441,
+  "name": "kele_innov_441_bakery_clarify",
+  "title": "烘焙甜品需求澄清",
+  "domain": "烘焙甜品",
+  "task": "需求澄清"
+ },
+ {
+  "n": 442,
+  "name": "kele_innov_442_bakery_spec",
+  "title": "烘焙甜品规格编写",
+  "domain": "烘焙甜品",
+  "task": "规格编写"
+ },
+ {
+  "n": 443,
+  "name": "kele_innov_443_bakery_quote",
+  "title": "烘焙甜品报价估算",
+  "domain": "烘焙甜品",
+  "task": "报价估算"
+ },
+ {
+  "n": 444,
+  "name": "kele_innov_444_bakery_schedule",
+  "title": "烘焙甜品排期计划",
+  "domain": "烘焙甜品",
+  "task": "排期计划"
+ },
+ {
+  "n": 445,
+  "name": "kele_innov_445_bakery_materials",
+  "title": "烘焙甜品素材清单",
+  "domain": "烘焙甜品",
+  "task": "素材清单"
+ },
+ {
+  "n": 446,
+  "name": "kele_innov_446_bakery_draft",
+  "title": "烘焙甜品初稿生成",
+  "domain": "烘焙甜品",
+  "task": "初稿生成"
+ },
+ {
+  "n": 447,
+  "name": "kele_innov_447_bakery_qc",
+  "title": "烘焙甜品质量检查",
+  "domain": "烘焙甜品",
+  "task": "质量检查"
+ },
+ {
+  "n": 448,
+  "name": "kele_innov_448_bakery_accept",
+  "title": "烘焙甜品证据验收",
+  "domain": "烘焙甜品",
+  "task": "证据验收"
+ },
+ {
+  "n": 449,
+  "name": "kele_innov_449_bakery_communicate",
+  "title": "烘焙甜品客户沟通",
+  "domain": "烘焙甜品",
+  "task": "客户沟通"
+ },
+ {
+  "n": 450,
+  "name": "kele_innov_450_bakery_deliver",
+  "title": "烘焙甜品交付打包",
+  "domain": "烘焙甜品",
+  "task": "交付打包"
+ },
+ {
+  "n": 451,
+  "name": "kele_innov_451_bakery_review",
+  "title": "烘焙甜品复盘改进",
+  "domain": "烘焙甜品",
+  "task": "复盘改进"
+ },
+ {
+  "n": 452,
+  "name": "kele_innov_452_bakery_risk",
+  "title": "烘焙甜品风险排查",
+  "domain": "烘焙甜品",
+  "task": "风险排查"
+ },
+ {
+  "n": 453,
+  "name": "kele_innov_453_bakery_data_review",
+  "title": "烘焙甜品数据复盘",
+  "domain": "烘焙甜品",
+  "task": "数据复盘"
+ },
+ {
+  "n": 454,
+  "name": "kele_innov_454_bakery_copy",
+  "title": "烘焙甜品文案优化",
+  "domain": "烘焙甜品",
+  "task": "文案优化"
+ },
+ {
+  "n": 455,
+  "name": "kele_innov_455_bakery_automation",
+  "title": "烘焙甜品流程自动化",
+  "domain": "烘焙甜品",
+  "task": "流程自动化"
+ },
+ {
+  "n": 456,
+  "name": "kele_innov_456_bakery_template",
+  "title": "烘焙甜品模板沉淀",
+  "domain": "烘焙甜品",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 457,
+  "name": "kele_innov_457_bakery_case",
+  "title": "烘焙甜品案例包装",
+  "domain": "烘焙甜品",
+  "task": "案例包装"
+ },
+ {
+  "n": 458,
+  "name": "kele_innov_458_bakery_followup",
+  "title": "烘焙甜品跟进提醒",
+  "domain": "烘焙甜品",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 459,
+  "name": "kele_innov_459_bakery_cost",
+  "title": "烘焙甜品成本核算",
+  "domain": "烘焙甜品",
+  "task": "成本核算"
+ },
+ {
+  "n": 460,
+  "name": "kele_innov_460_bakery_publish",
+  "title": "烘焙甜品发布清单",
+  "domain": "烘焙甜品",
+  "task": "发布清单"
+ },
+ {
+  "n": 461,
+  "name": "kele_innov_461_hotel_clarify",
+  "title": "酒店民宿需求澄清",
+  "domain": "酒店民宿",
+  "task": "需求澄清"
+ },
+ {
+  "n": 462,
+  "name": "kele_innov_462_hotel_spec",
+  "title": "酒店民宿规格编写",
+  "domain": "酒店民宿",
+  "task": "规格编写"
+ },
+ {
+  "n": 463,
+  "name": "kele_innov_463_hotel_quote",
+  "title": "酒店民宿报价估算",
+  "domain": "酒店民宿",
+  "task": "报价估算"
+ },
+ {
+  "n": 464,
+  "name": "kele_innov_464_hotel_schedule",
+  "title": "酒店民宿排期计划",
+  "domain": "酒店民宿",
+  "task": "排期计划"
+ },
+ {
+  "n": 465,
+  "name": "kele_innov_465_hotel_materials",
+  "title": "酒店民宿素材清单",
+  "domain": "酒店民宿",
+  "task": "素材清单"
+ },
+ {
+  "n": 466,
+  "name": "kele_innov_466_hotel_draft",
+  "title": "酒店民宿初稿生成",
+  "domain": "酒店民宿",
+  "task": "初稿生成"
+ },
+ {
+  "n": 467,
+  "name": "kele_innov_467_hotel_qc",
+  "title": "酒店民宿质量检查",
+  "domain": "酒店民宿",
+  "task": "质量检查"
+ },
+ {
+  "n": 468,
+  "name": "kele_innov_468_hotel_accept",
+  "title": "酒店民宿证据验收",
+  "domain": "酒店民宿",
+  "task": "证据验收"
+ },
+ {
+  "n": 469,
+  "name": "kele_innov_469_hotel_communicate",
+  "title": "酒店民宿客户沟通",
+  "domain": "酒店民宿",
+  "task": "客户沟通"
+ },
+ {
+  "n": 470,
+  "name": "kele_innov_470_hotel_deliver",
+  "title": "酒店民宿交付打包",
+  "domain": "酒店民宿",
+  "task": "交付打包"
+ },
+ {
+  "n": 471,
+  "name": "kele_innov_471_hotel_review",
+  "title": "酒店民宿复盘改进",
+  "domain": "酒店民宿",
+  "task": "复盘改进"
+ },
+ {
+  "n": 472,
+  "name": "kele_innov_472_hotel_risk",
+  "title": "酒店民宿风险排查",
+  "domain": "酒店民宿",
+  "task": "风险排查"
+ },
+ {
+  "n": 473,
+  "name": "kele_innov_473_hotel_data_review",
+  "title": "酒店民宿数据复盘",
+  "domain": "酒店民宿",
+  "task": "数据复盘"
+ },
+ {
+  "n": 474,
+  "name": "kele_innov_474_hotel_copy",
+  "title": "酒店民宿文案优化",
+  "domain": "酒店民宿",
+  "task": "文案优化"
+ },
+ {
+  "n": 475,
+  "name": "kele_innov_475_hotel_automation",
+  "title": "酒店民宿流程自动化",
+  "domain": "酒店民宿",
+  "task": "流程自动化"
+ },
+ {
+  "n": 476,
+  "name": "kele_innov_476_hotel_template",
+  "title": "酒店民宿模板沉淀",
+  "domain": "酒店民宿",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 477,
+  "name": "kele_innov_477_hotel_case",
+  "title": "酒店民宿案例包装",
+  "domain": "酒店民宿",
+  "task": "案例包装"
+ },
+ {
+  "n": 478,
+  "name": "kele_innov_478_hotel_followup",
+  "title": "酒店民宿跟进提醒",
+  "domain": "酒店民宿",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 479,
+  "name": "kele_innov_479_hotel_cost",
+  "title": "酒店民宿成本核算",
+  "domain": "酒店民宿",
+  "task": "成本核算"
+ },
+ {
+  "n": 480,
+  "name": "kele_innov_480_hotel_publish",
+  "title": "酒店民宿发布清单",
+  "domain": "酒店民宿",
+  "task": "发布清单"
+ },
+ {
+  "n": 481,
+  "name": "kele_innov_481_travel_clarify",
+  "title": "旅游线路需求澄清",
+  "domain": "旅游线路",
+  "task": "需求澄清"
+ },
+ {
+  "n": 482,
+  "name": "kele_innov_482_travel_spec",
+  "title": "旅游线路规格编写",
+  "domain": "旅游线路",
+  "task": "规格编写"
+ },
+ {
+  "n": 483,
+  "name": "kele_innov_483_travel_quote",
+  "title": "旅游线路报价估算",
+  "domain": "旅游线路",
+  "task": "报价估算"
+ },
+ {
+  "n": 484,
+  "name": "kele_innov_484_travel_schedule",
+  "title": "旅游线路排期计划",
+  "domain": "旅游线路",
+  "task": "排期计划"
+ },
+ {
+  "n": 485,
+  "name": "kele_innov_485_travel_materials",
+  "title": "旅游线路素材清单",
+  "domain": "旅游线路",
+  "task": "素材清单"
+ },
+ {
+  "n": 486,
+  "name": "kele_innov_486_travel_draft",
+  "title": "旅游线路初稿生成",
+  "domain": "旅游线路",
+  "task": "初稿生成"
+ },
+ {
+  "n": 487,
+  "name": "kele_innov_487_travel_qc",
+  "title": "旅游线路质量检查",
+  "domain": "旅游线路",
+  "task": "质量检查"
+ },
+ {
+  "n": 488,
+  "name": "kele_innov_488_travel_accept",
+  "title": "旅游线路证据验收",
+  "domain": "旅游线路",
+  "task": "证据验收"
+ },
+ {
+  "n": 489,
+  "name": "kele_innov_489_travel_communicate",
+  "title": "旅游线路客户沟通",
+  "domain": "旅游线路",
+  "task": "客户沟通"
+ },
+ {
+  "n": 490,
+  "name": "kele_innov_490_travel_deliver",
+  "title": "旅游线路交付打包",
+  "domain": "旅游线路",
+  "task": "交付打包"
+ },
+ {
+  "n": 491,
+  "name": "kele_innov_491_travel_review",
+  "title": "旅游线路复盘改进",
+  "domain": "旅游线路",
+  "task": "复盘改进"
+ },
+ {
+  "n": 492,
+  "name": "kele_innov_492_travel_risk",
+  "title": "旅游线路风险排查",
+  "domain": "旅游线路",
+  "task": "风险排查"
+ },
+ {
+  "n": 493,
+  "name": "kele_innov_493_travel_data_review",
+  "title": "旅游线路数据复盘",
+  "domain": "旅游线路",
+  "task": "数据复盘"
+ },
+ {
+  "n": 494,
+  "name": "kele_innov_494_travel_copy",
+  "title": "旅游线路文案优化",
+  "domain": "旅游线路",
+  "task": "文案优化"
+ },
+ {
+  "n": 495,
+  "name": "kele_innov_495_travel_automation",
+  "title": "旅游线路流程自动化",
+  "domain": "旅游线路",
+  "task": "流程自动化"
+ },
+ {
+  "n": 496,
+  "name": "kele_innov_496_travel_template",
+  "title": "旅游线路模板沉淀",
+  "domain": "旅游线路",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 497,
+  "name": "kele_innov_497_travel_case",
+  "title": "旅游线路案例包装",
+  "domain": "旅游线路",
+  "task": "案例包装"
+ },
+ {
+  "n": 498,
+  "name": "kele_innov_498_travel_followup",
+  "title": "旅游线路跟进提醒",
+  "domain": "旅游线路",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 499,
+  "name": "kele_innov_499_travel_cost",
+  "title": "旅游线路成本核算",
+  "domain": "旅游线路",
+  "task": "成本核算"
+ },
+ {
+  "n": 500,
+  "name": "kele_innov_500_travel_publish",
+  "title": "旅游线路发布清单",
+  "domain": "旅游线路",
+  "task": "发布清单"
+ },
+ {
+  "n": 501,
+  "name": "kele_innov_501_wedding_clarify",
+  "title": "婚庆策划需求澄清",
+  "domain": "婚庆策划",
+  "task": "需求澄清"
+ },
+ {
+  "n": 502,
+  "name": "kele_innov_502_wedding_spec",
+  "title": "婚庆策划规格编写",
+  "domain": "婚庆策划",
+  "task": "规格编写"
+ },
+ {
+  "n": 503,
+  "name": "kele_innov_503_wedding_quote",
+  "title": "婚庆策划报价估算",
+  "domain": "婚庆策划",
+  "task": "报价估算"
+ },
+ {
+  "n": 504,
+  "name": "kele_innov_504_wedding_schedule",
+  "title": "婚庆策划排期计划",
+  "domain": "婚庆策划",
+  "task": "排期计划"
+ },
+ {
+  "n": 505,
+  "name": "kele_innov_505_wedding_materials",
+  "title": "婚庆策划素材清单",
+  "domain": "婚庆策划",
+  "task": "素材清单"
+ },
+ {
+  "n": 506,
+  "name": "kele_innov_506_wedding_draft",
+  "title": "婚庆策划初稿生成",
+  "domain": "婚庆策划",
+  "task": "初稿生成"
+ },
+ {
+  "n": 507,
+  "name": "kele_innov_507_wedding_qc",
+  "title": "婚庆策划质量检查",
+  "domain": "婚庆策划",
+  "task": "质量检查"
+ },
+ {
+  "n": 508,
+  "name": "kele_innov_508_wedding_accept",
+  "title": "婚庆策划证据验收",
+  "domain": "婚庆策划",
+  "task": "证据验收"
+ },
+ {
+  "n": 509,
+  "name": "kele_innov_509_wedding_communicate",
+  "title": "婚庆策划客户沟通",
+  "domain": "婚庆策划",
+  "task": "客户沟通"
+ },
+ {
+  "n": 510,
+  "name": "kele_innov_510_wedding_deliver",
+  "title": "婚庆策划交付打包",
+  "domain": "婚庆策划",
+  "task": "交付打包"
+ },
+ {
+  "n": 511,
+  "name": "kele_innov_511_wedding_review",
+  "title": "婚庆策划复盘改进",
+  "domain": "婚庆策划",
+  "task": "复盘改进"
+ },
+ {
+  "n": 512,
+  "name": "kele_innov_512_wedding_risk",
+  "title": "婚庆策划风险排查",
+  "domain": "婚庆策划",
+  "task": "风险排查"
+ },
+ {
+  "n": 513,
+  "name": "kele_innov_513_wedding_data_review",
+  "title": "婚庆策划数据复盘",
+  "domain": "婚庆策划",
+  "task": "数据复盘"
+ },
+ {
+  "n": 514,
+  "name": "kele_innov_514_wedding_copy",
+  "title": "婚庆策划文案优化",
+  "domain": "婚庆策划",
+  "task": "文案优化"
+ },
+ {
+  "n": 515,
+  "name": "kele_innov_515_wedding_automation",
+  "title": "婚庆策划流程自动化",
+  "domain": "婚庆策划",
+  "task": "流程自动化"
+ },
+ {
+  "n": 516,
+  "name": "kele_innov_516_wedding_template",
+  "title": "婚庆策划模板沉淀",
+  "domain": "婚庆策划",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 517,
+  "name": "kele_innov_517_wedding_case",
+  "title": "婚庆策划案例包装",
+  "domain": "婚庆策划",
+  "task": "案例包装"
+ },
+ {
+  "n": 518,
+  "name": "kele_innov_518_wedding_followup",
+  "title": "婚庆策划跟进提醒",
+  "domain": "婚庆策划",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 519,
+  "name": "kele_innov_519_wedding_cost",
+  "title": "婚庆策划成本核算",
+  "domain": "婚庆策划",
+  "task": "成本核算"
+ },
+ {
+  "n": 520,
+  "name": "kele_innov_520_wedding_publish",
+  "title": "婚庆策划发布清单",
+  "domain": "婚庆策划",
+  "task": "发布清单"
+ },
+ {
+  "n": 521,
+  "name": "kele_innov_521_photo_clarify",
+  "title": "摄影写真需求澄清",
+  "domain": "摄影写真",
+  "task": "需求澄清"
+ },
+ {
+  "n": 522,
+  "name": "kele_innov_522_photo_spec",
+  "title": "摄影写真规格编写",
+  "domain": "摄影写真",
+  "task": "规格编写"
+ },
+ {
+  "n": 523,
+  "name": "kele_innov_523_photo_quote",
+  "title": "摄影写真报价估算",
+  "domain": "摄影写真",
+  "task": "报价估算"
+ },
+ {
+  "n": 524,
+  "name": "kele_innov_524_photo_schedule",
+  "title": "摄影写真排期计划",
+  "domain": "摄影写真",
+  "task": "排期计划"
+ },
+ {
+  "n": 525,
+  "name": "kele_innov_525_photo_materials",
+  "title": "摄影写真素材清单",
+  "domain": "摄影写真",
+  "task": "素材清单"
+ },
+ {
+  "n": 526,
+  "name": "kele_innov_526_photo_draft",
+  "title": "摄影写真初稿生成",
+  "domain": "摄影写真",
+  "task": "初稿生成"
+ },
+ {
+  "n": 527,
+  "name": "kele_innov_527_photo_qc",
+  "title": "摄影写真质量检查",
+  "domain": "摄影写真",
+  "task": "质量检查"
+ },
+ {
+  "n": 528,
+  "name": "kele_innov_528_photo_accept",
+  "title": "摄影写真证据验收",
+  "domain": "摄影写真",
+  "task": "证据验收"
+ },
+ {
+  "n": 529,
+  "name": "kele_innov_529_photo_communicate",
+  "title": "摄影写真客户沟通",
+  "domain": "摄影写真",
+  "task": "客户沟通"
+ },
+ {
+  "n": 530,
+  "name": "kele_innov_530_photo_deliver",
+  "title": "摄影写真交付打包",
+  "domain": "摄影写真",
+  "task": "交付打包"
+ },
+ {
+  "n": 531,
+  "name": "kele_innov_531_photo_review",
+  "title": "摄影写真复盘改进",
+  "domain": "摄影写真",
+  "task": "复盘改进"
+ },
+ {
+  "n": 532,
+  "name": "kele_innov_532_photo_risk",
+  "title": "摄影写真风险排查",
+  "domain": "摄影写真",
+  "task": "风险排查"
+ },
+ {
+  "n": 533,
+  "name": "kele_innov_533_photo_data_review",
+  "title": "摄影写真数据复盘",
+  "domain": "摄影写真",
+  "task": "数据复盘"
+ },
+ {
+  "n": 534,
+  "name": "kele_innov_534_photo_copy",
+  "title": "摄影写真文案优化",
+  "domain": "摄影写真",
+  "task": "文案优化"
+ },
+ {
+  "n": 535,
+  "name": "kele_innov_535_photo_automation",
+  "title": "摄影写真流程自动化",
+  "domain": "摄影写真",
+  "task": "流程自动化"
+ },
+ {
+  "n": 536,
+  "name": "kele_innov_536_photo_template",
+  "title": "摄影写真模板沉淀",
+  "domain": "摄影写真",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 537,
+  "name": "kele_innov_537_photo_case",
+  "title": "摄影写真案例包装",
+  "domain": "摄影写真",
+  "task": "案例包装"
+ },
+ {
+  "n": 538,
+  "name": "kele_innov_538_photo_followup",
+  "title": "摄影写真跟进提醒",
+  "domain": "摄影写真",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 539,
+  "name": "kele_innov_539_photo_cost",
+  "title": "摄影写真成本核算",
+  "domain": "摄影写真",
+  "task": "成本核算"
+ },
+ {
+  "n": 540,
+  "name": "kele_innov_540_photo_publish",
+  "title": "摄影写真发布清单",
+  "domain": "摄影写真",
+  "task": "发布清单"
+ },
+ {
+  "n": 541,
+  "name": "kele_innov_541_legal_aid_clarify",
+  "title": "律师咨询辅助需求澄清",
+  "domain": "律师咨询辅助",
+  "task": "需求澄清"
+ },
+ {
+  "n": 542,
+  "name": "kele_innov_542_legal_aid_spec",
+  "title": "律师咨询辅助规格编写",
+  "domain": "律师咨询辅助",
+  "task": "规格编写"
+ },
+ {
+  "n": 543,
+  "name": "kele_innov_543_legal_aid_quote",
+  "title": "律师咨询辅助报价估算",
+  "domain": "律师咨询辅助",
+  "task": "报价估算"
+ },
+ {
+  "n": 544,
+  "name": "kele_innov_544_legal_aid_schedule",
+  "title": "律师咨询辅助排期计划",
+  "domain": "律师咨询辅助",
+  "task": "排期计划"
+ },
+ {
+  "n": 545,
+  "name": "kele_innov_545_legal_aid_materials",
+  "title": "律师咨询辅助素材清单",
+  "domain": "律师咨询辅助",
+  "task": "素材清单"
+ },
+ {
+  "n": 546,
+  "name": "kele_innov_546_legal_aid_draft",
+  "title": "律师咨询辅助初稿生成",
+  "domain": "律师咨询辅助",
+  "task": "初稿生成"
+ },
+ {
+  "n": 547,
+  "name": "kele_innov_547_legal_aid_qc",
+  "title": "律师咨询辅助质量检查",
+  "domain": "律师咨询辅助",
+  "task": "质量检查"
+ },
+ {
+  "n": 548,
+  "name": "kele_innov_548_legal_aid_accept",
+  "title": "律师咨询辅助证据验收",
+  "domain": "律师咨询辅助",
+  "task": "证据验收"
+ },
+ {
+  "n": 549,
+  "name": "kele_innov_549_legal_aid_communicate",
+  "title": "律师咨询辅助客户沟通",
+  "domain": "律师咨询辅助",
+  "task": "客户沟通"
+ },
+ {
+  "n": 550,
+  "name": "kele_innov_550_legal_aid_deliver",
+  "title": "律师咨询辅助交付打包",
+  "domain": "律师咨询辅助",
+  "task": "交付打包"
+ },
+ {
+  "n": 551,
+  "name": "kele_innov_551_legal_aid_review",
+  "title": "律师咨询辅助复盘改进",
+  "domain": "律师咨询辅助",
+  "task": "复盘改进"
+ },
+ {
+  "n": 552,
+  "name": "kele_innov_552_legal_aid_risk",
+  "title": "律师咨询辅助风险排查",
+  "domain": "律师咨询辅助",
+  "task": "风险排查"
+ },
+ {
+  "n": 553,
+  "name": "kele_innov_553_legal_aid_data_review",
+  "title": "律师咨询辅助数据复盘",
+  "domain": "律师咨询辅助",
+  "task": "数据复盘"
+ },
+ {
+  "n": 554,
+  "name": "kele_innov_554_legal_aid_copy",
+  "title": "律师咨询辅助文案优化",
+  "domain": "律师咨询辅助",
+  "task": "文案优化"
+ },
+ {
+  "n": 555,
+  "name": "kele_innov_555_legal_aid_automation",
+  "title": "律师咨询辅助流程自动化",
+  "domain": "律师咨询辅助",
+  "task": "流程自动化"
+ },
+ {
+  "n": 556,
+  "name": "kele_innov_556_legal_aid_template",
+  "title": "律师咨询辅助模板沉淀",
+  "domain": "律师咨询辅助",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 557,
+  "name": "kele_innov_557_legal_aid_case",
+  "title": "律师咨询辅助案例包装",
+  "domain": "律师咨询辅助",
+  "task": "案例包装"
+ },
+ {
+  "n": 558,
+  "name": "kele_innov_558_legal_aid_followup",
+  "title": "律师咨询辅助跟进提醒",
+  "domain": "律师咨询辅助",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 559,
+  "name": "kele_innov_559_legal_aid_cost",
+  "title": "律师咨询辅助成本核算",
+  "domain": "律师咨询辅助",
+  "task": "成本核算"
+ },
+ {
+  "n": 560,
+  "name": "kele_innov_560_legal_aid_publish",
+  "title": "律师咨询辅助发布清单",
+  "domain": "律师咨询辅助",
+  "task": "发布清单"
+ },
+ {
+  "n": 561,
+  "name": "kele_innov_561_tax_aid_clarify",
+  "title": "财税记账辅助需求澄清",
+  "domain": "财税记账辅助",
+  "task": "需求澄清"
+ },
+ {
+  "n": 562,
+  "name": "kele_innov_562_tax_aid_spec",
+  "title": "财税记账辅助规格编写",
+  "domain": "财税记账辅助",
+  "task": "规格编写"
+ },
+ {
+  "n": 563,
+  "name": "kele_innov_563_tax_aid_quote",
+  "title": "财税记账辅助报价估算",
+  "domain": "财税记账辅助",
+  "task": "报价估算"
+ },
+ {
+  "n": 564,
+  "name": "kele_innov_564_tax_aid_schedule",
+  "title": "财税记账辅助排期计划",
+  "domain": "财税记账辅助",
+  "task": "排期计划"
+ },
+ {
+  "n": 565,
+  "name": "kele_innov_565_tax_aid_materials",
+  "title": "财税记账辅助素材清单",
+  "domain": "财税记账辅助",
+  "task": "素材清单"
+ },
+ {
+  "n": 566,
+  "name": "kele_innov_566_tax_aid_draft",
+  "title": "财税记账辅助初稿生成",
+  "domain": "财税记账辅助",
+  "task": "初稿生成"
+ },
+ {
+  "n": 567,
+  "name": "kele_innov_567_tax_aid_qc",
+  "title": "财税记账辅助质量检查",
+  "domain": "财税记账辅助",
+  "task": "质量检查"
+ },
+ {
+  "n": 568,
+  "name": "kele_innov_568_tax_aid_accept",
+  "title": "财税记账辅助证据验收",
+  "domain": "财税记账辅助",
+  "task": "证据验收"
+ },
+ {
+  "n": 569,
+  "name": "kele_innov_569_tax_aid_communicate",
+  "title": "财税记账辅助客户沟通",
+  "domain": "财税记账辅助",
+  "task": "客户沟通"
+ },
+ {
+  "n": 570,
+  "name": "kele_innov_570_tax_aid_deliver",
+  "title": "财税记账辅助交付打包",
+  "domain": "财税记账辅助",
+  "task": "交付打包"
+ },
+ {
+  "n": 571,
+  "name": "kele_innov_571_tax_aid_review",
+  "title": "财税记账辅助复盘改进",
+  "domain": "财税记账辅助",
+  "task": "复盘改进"
+ },
+ {
+  "n": 572,
+  "name": "kele_innov_572_tax_aid_risk",
+  "title": "财税记账辅助风险排查",
+  "domain": "财税记账辅助",
+  "task": "风险排查"
+ },
+ {
+  "n": 573,
+  "name": "kele_innov_573_tax_aid_data_review",
+  "title": "财税记账辅助数据复盘",
+  "domain": "财税记账辅助",
+  "task": "数据复盘"
+ },
+ {
+  "n": 574,
+  "name": "kele_innov_574_tax_aid_copy",
+  "title": "财税记账辅助文案优化",
+  "domain": "财税记账辅助",
+  "task": "文案优化"
+ },
+ {
+  "n": 575,
+  "name": "kele_innov_575_tax_aid_automation",
+  "title": "财税记账辅助流程自动化",
+  "domain": "财税记账辅助",
+  "task": "流程自动化"
+ },
+ {
+  "n": 576,
+  "name": "kele_innov_576_tax_aid_template",
+  "title": "财税记账辅助模板沉淀",
+  "domain": "财税记账辅助",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 577,
+  "name": "kele_innov_577_tax_aid_case",
+  "title": "财税记账辅助案例包装",
+  "domain": "财税记账辅助",
+  "task": "案例包装"
+ },
+ {
+  "n": 578,
+  "name": "kele_innov_578_tax_aid_followup",
+  "title": "财税记账辅助跟进提醒",
+  "domain": "财税记账辅助",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 579,
+  "name": "kele_innov_579_tax_aid_cost",
+  "title": "财税记账辅助成本核算",
+  "domain": "财税记账辅助",
+  "task": "成本核算"
+ },
+ {
+  "n": 580,
+  "name": "kele_innov_580_tax_aid_publish",
+  "title": "财税记账辅助发布清单",
+  "domain": "财税记账辅助",
+  "task": "发布清单"
+ },
+ {
+  "n": 581,
+  "name": "kele_innov_581_recruiting_clarify",
+  "title": "人力招聘需求澄清",
+  "domain": "人力招聘",
+  "task": "需求澄清"
+ },
+ {
+  "n": 582,
+  "name": "kele_innov_582_recruiting_spec",
+  "title": "人力招聘规格编写",
+  "domain": "人力招聘",
+  "task": "规格编写"
+ },
+ {
+  "n": 583,
+  "name": "kele_innov_583_recruiting_quote",
+  "title": "人力招聘报价估算",
+  "domain": "人力招聘",
+  "task": "报价估算"
+ },
+ {
+  "n": 584,
+  "name": "kele_innov_584_recruiting_schedule",
+  "title": "人力招聘排期计划",
+  "domain": "人力招聘",
+  "task": "排期计划"
+ },
+ {
+  "n": 585,
+  "name": "kele_innov_585_recruiting_materials",
+  "title": "人力招聘素材清单",
+  "domain": "人力招聘",
+  "task": "素材清单"
+ },
+ {
+  "n": 586,
+  "name": "kele_innov_586_recruiting_draft",
+  "title": "人力招聘初稿生成",
+  "domain": "人力招聘",
+  "task": "初稿生成"
+ },
+ {
+  "n": 587,
+  "name": "kele_innov_587_recruiting_qc",
+  "title": "人力招聘质量检查",
+  "domain": "人力招聘",
+  "task": "质量检查"
+ },
+ {
+  "n": 588,
+  "name": "kele_innov_588_recruiting_accept",
+  "title": "人力招聘证据验收",
+  "domain": "人力招聘",
+  "task": "证据验收"
+ },
+ {
+  "n": 589,
+  "name": "kele_innov_589_recruiting_communicate",
+  "title": "人力招聘客户沟通",
+  "domain": "人力招聘",
+  "task": "客户沟通"
+ },
+ {
+  "n": 590,
+  "name": "kele_innov_590_recruiting_deliver",
+  "title": "人力招聘交付打包",
+  "domain": "人力招聘",
+  "task": "交付打包"
+ },
+ {
+  "n": 591,
+  "name": "kele_innov_591_recruiting_review",
+  "title": "人力招聘复盘改进",
+  "domain": "人力招聘",
+  "task": "复盘改进"
+ },
+ {
+  "n": 592,
+  "name": "kele_innov_592_recruiting_risk",
+  "title": "人力招聘风险排查",
+  "domain": "人力招聘",
+  "task": "风险排查"
+ },
+ {
+  "n": 593,
+  "name": "kele_innov_593_recruiting_data_review",
+  "title": "人力招聘数据复盘",
+  "domain": "人力招聘",
+  "task": "数据复盘"
+ },
+ {
+  "n": 594,
+  "name": "kele_innov_594_recruiting_copy",
+  "title": "人力招聘文案优化",
+  "domain": "人力招聘",
+  "task": "文案优化"
+ },
+ {
+  "n": 595,
+  "name": "kele_innov_595_recruiting_automation",
+  "title": "人力招聘流程自动化",
+  "domain": "人力招聘",
+  "task": "流程自动化"
+ },
+ {
+  "n": 596,
+  "name": "kele_innov_596_recruiting_template",
+  "title": "人力招聘模板沉淀",
+  "domain": "人力招聘",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 597,
+  "name": "kele_innov_597_recruiting_case",
+  "title": "人力招聘案例包装",
+  "domain": "人力招聘",
+  "task": "案例包装"
+ },
+ {
+  "n": 598,
+  "name": "kele_innov_598_recruiting_followup",
+  "title": "人力招聘跟进提醒",
+  "domain": "人力招聘",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 599,
+  "name": "kele_innov_599_recruiting_cost",
+  "title": "人力招聘成本核算",
+  "domain": "人力招聘",
+  "task": "成本核算"
+ },
+ {
+  "n": 600,
+  "name": "kele_innov_600_recruiting_publish",
+  "title": "人力招聘发布清单",
+  "domain": "人力招聘",
+  "task": "发布清单"
+ },
+ {
+  "n": 601,
+  "name": "kele_innov_601_training_clarify",
+  "title": "企业培训需求澄清",
+  "domain": "企业培训",
+  "task": "需求澄清"
+ },
+ {
+  "n": 602,
+  "name": "kele_innov_602_training_spec",
+  "title": "企业培训规格编写",
+  "domain": "企业培训",
+  "task": "规格编写"
+ },
+ {
+  "n": 603,
+  "name": "kele_innov_603_training_quote",
+  "title": "企业培训报价估算",
+  "domain": "企业培训",
+  "task": "报价估算"
+ },
+ {
+  "n": 604,
+  "name": "kele_innov_604_training_schedule",
+  "title": "企业培训排期计划",
+  "domain": "企业培训",
+  "task": "排期计划"
+ },
+ {
+  "n": 605,
+  "name": "kele_innov_605_training_materials",
+  "title": "企业培训素材清单",
+  "domain": "企业培训",
+  "task": "素材清单"
+ },
+ {
+  "n": 606,
+  "name": "kele_innov_606_training_draft",
+  "title": "企业培训初稿生成",
+  "domain": "企业培训",
+  "task": "初稿生成"
+ },
+ {
+  "n": 607,
+  "name": "kele_innov_607_training_qc",
+  "title": "企业培训质量检查",
+  "domain": "企业培训",
+  "task": "质量检查"
+ },
+ {
+  "n": 608,
+  "name": "kele_innov_608_training_accept",
+  "title": "企业培训证据验收",
+  "domain": "企业培训",
+  "task": "证据验收"
+ },
+ {
+  "n": 609,
+  "name": "kele_innov_609_training_communicate",
+  "title": "企业培训客户沟通",
+  "domain": "企业培训",
+  "task": "客户沟通"
+ },
+ {
+  "n": 610,
+  "name": "kele_innov_610_training_deliver",
+  "title": "企业培训交付打包",
+  "domain": "企业培训",
+  "task": "交付打包"
+ },
+ {
+  "n": 611,
+  "name": "kele_innov_611_training_review",
+  "title": "企业培训复盘改进",
+  "domain": "企业培训",
+  "task": "复盘改进"
+ },
+ {
+  "n": 612,
+  "name": "kele_innov_612_training_risk",
+  "title": "企业培训风险排查",
+  "domain": "企业培训",
+  "task": "风险排查"
+ },
+ {
+  "n": 613,
+  "name": "kele_innov_613_training_data_review",
+  "title": "企业培训数据复盘",
+  "domain": "企业培训",
+  "task": "数据复盘"
+ },
+ {
+  "n": 614,
+  "name": "kele_innov_614_training_copy",
+  "title": "企业培训文案优化",
+  "domain": "企业培训",
+  "task": "文案优化"
+ },
+ {
+  "n": 615,
+  "name": "kele_innov_615_training_automation",
+  "title": "企业培训流程自动化",
+  "domain": "企业培训",
+  "task": "流程自动化"
+ },
+ {
+  "n": 616,
+  "name": "kele_innov_616_training_template",
+  "title": "企业培训模板沉淀",
+  "domain": "企业培训",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 617,
+  "name": "kele_innov_617_training_case",
+  "title": "企业培训案例包装",
+  "domain": "企业培训",
+  "task": "案例包装"
+ },
+ {
+  "n": 618,
+  "name": "kele_innov_618_training_followup",
+  "title": "企业培训跟进提醒",
+  "domain": "企业培训",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 619,
+  "name": "kele_innov_619_training_cost",
+  "title": "企业培训成本核算",
+  "domain": "企业培训",
+  "task": "成本核算"
+ },
+ {
+  "n": 620,
+  "name": "kele_innov_620_training_publish",
+  "title": "企业培训发布清单",
+  "domain": "企业培训",
+  "task": "发布清单"
+ },
+ {
+  "n": 621,
+  "name": "kele_innov_621_ecommerce_clarify",
+  "title": "电商运营需求澄清",
+  "domain": "电商运营",
+  "task": "需求澄清"
+ },
+ {
+  "n": 622,
+  "name": "kele_innov_622_ecommerce_spec",
+  "title": "电商运营规格编写",
+  "domain": "电商运营",
+  "task": "规格编写"
+ },
+ {
+  "n": 623,
+  "name": "kele_innov_623_ecommerce_quote",
+  "title": "电商运营报价估算",
+  "domain": "电商运营",
+  "task": "报价估算"
+ },
+ {
+  "n": 624,
+  "name": "kele_innov_624_ecommerce_schedule",
+  "title": "电商运营排期计划",
+  "domain": "电商运营",
+  "task": "排期计划"
+ },
+ {
+  "n": 625,
+  "name": "kele_innov_625_ecommerce_materials",
+  "title": "电商运营素材清单",
+  "domain": "电商运营",
+  "task": "素材清单"
+ },
+ {
+  "n": 626,
+  "name": "kele_innov_626_ecommerce_draft",
+  "title": "电商运营初稿生成",
+  "domain": "电商运营",
+  "task": "初稿生成"
+ },
+ {
+  "n": 627,
+  "name": "kele_innov_627_ecommerce_qc",
+  "title": "电商运营质量检查",
+  "domain": "电商运营",
+  "task": "质量检查"
+ },
+ {
+  "n": 628,
+  "name": "kele_innov_628_ecommerce_accept",
+  "title": "电商运营证据验收",
+  "domain": "电商运营",
+  "task": "证据验收"
+ },
+ {
+  "n": 629,
+  "name": "kele_innov_629_ecommerce_communicate",
+  "title": "电商运营客户沟通",
+  "domain": "电商运营",
+  "task": "客户沟通"
+ },
+ {
+  "n": 630,
+  "name": "kele_innov_630_ecommerce_deliver",
+  "title": "电商运营交付打包",
+  "domain": "电商运营",
+  "task": "交付打包"
+ },
+ {
+  "n": 631,
+  "name": "kele_innov_631_ecommerce_review",
+  "title": "电商运营复盘改进",
+  "domain": "电商运营",
+  "task": "复盘改进"
+ },
+ {
+  "n": 632,
+  "name": "kele_innov_632_ecommerce_risk",
+  "title": "电商运营风险排查",
+  "domain": "电商运营",
+  "task": "风险排查"
+ },
+ {
+  "n": 633,
+  "name": "kele_innov_633_ecommerce_data_review",
+  "title": "电商运营数据复盘",
+  "domain": "电商运营",
+  "task": "数据复盘"
+ },
+ {
+  "n": 634,
+  "name": "kele_innov_634_ecommerce_copy",
+  "title": "电商运营文案优化",
+  "domain": "电商运营",
+  "task": "文案优化"
+ },
+ {
+  "n": 635,
+  "name": "kele_innov_635_ecommerce_automation",
+  "title": "电商运营流程自动化",
+  "domain": "电商运营",
+  "task": "流程自动化"
+ },
+ {
+  "n": 636,
+  "name": "kele_innov_636_ecommerce_template",
+  "title": "电商运营模板沉淀",
+  "domain": "电商运营",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 637,
+  "name": "kele_innov_637_ecommerce_case",
+  "title": "电商运营案例包装",
+  "domain": "电商运营",
+  "task": "案例包装"
+ },
+ {
+  "n": 638,
+  "name": "kele_innov_638_ecommerce_followup",
+  "title": "电商运营跟进提醒",
+  "domain": "电商运营",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 639,
+  "name": "kele_innov_639_ecommerce_cost",
+  "title": "电商运营成本核算",
+  "domain": "电商运营",
+  "task": "成本核算"
+ },
+ {
+  "n": 640,
+  "name": "kele_innov_640_ecommerce_publish",
+  "title": "电商运营发布清单",
+  "domain": "电商运营",
+  "task": "发布清单"
+ },
+ {
+  "n": 641,
+  "name": "kele_innov_641_livestream_clarify",
+  "title": "直播带货需求澄清",
+  "domain": "直播带货",
+  "task": "需求澄清"
+ },
+ {
+  "n": 642,
+  "name": "kele_innov_642_livestream_spec",
+  "title": "直播带货规格编写",
+  "domain": "直播带货",
+  "task": "规格编写"
+ },
+ {
+  "n": 643,
+  "name": "kele_innov_643_livestream_quote",
+  "title": "直播带货报价估算",
+  "domain": "直播带货",
+  "task": "报价估算"
+ },
+ {
+  "n": 644,
+  "name": "kele_innov_644_livestream_schedule",
+  "title": "直播带货排期计划",
+  "domain": "直播带货",
+  "task": "排期计划"
+ },
+ {
+  "n": 645,
+  "name": "kele_innov_645_livestream_materials",
+  "title": "直播带货素材清单",
+  "domain": "直播带货",
+  "task": "素材清单"
+ },
+ {
+  "n": 646,
+  "name": "kele_innov_646_livestream_draft",
+  "title": "直播带货初稿生成",
+  "domain": "直播带货",
+  "task": "初稿生成"
+ },
+ {
+  "n": 647,
+  "name": "kele_innov_647_livestream_qc",
+  "title": "直播带货质量检查",
+  "domain": "直播带货",
+  "task": "质量检查"
+ },
+ {
+  "n": 648,
+  "name": "kele_innov_648_livestream_accept",
+  "title": "直播带货证据验收",
+  "domain": "直播带货",
+  "task": "证据验收"
+ },
+ {
+  "n": 649,
+  "name": "kele_innov_649_livestream_communicate",
+  "title": "直播带货客户沟通",
+  "domain": "直播带货",
+  "task": "客户沟通"
+ },
+ {
+  "n": 650,
+  "name": "kele_innov_650_livestream_deliver",
+  "title": "直播带货交付打包",
+  "domain": "直播带货",
+  "task": "交付打包"
+ },
+ {
+  "n": 651,
+  "name": "kele_innov_651_livestream_review",
+  "title": "直播带货复盘改进",
+  "domain": "直播带货",
+  "task": "复盘改进"
+ },
+ {
+  "n": 652,
+  "name": "kele_innov_652_livestream_risk",
+  "title": "直播带货风险排查",
+  "domain": "直播带货",
+  "task": "风险排查"
+ },
+ {
+  "n": 653,
+  "name": "kele_innov_653_livestream_data_review",
+  "title": "直播带货数据复盘",
+  "domain": "直播带货",
+  "task": "数据复盘"
+ },
+ {
+  "n": 654,
+  "name": "kele_innov_654_livestream_copy",
+  "title": "直播带货文案优化",
+  "domain": "直播带货",
+  "task": "文案优化"
+ },
+ {
+  "n": 655,
+  "name": "kele_innov_655_livestream_automation",
+  "title": "直播带货流程自动化",
+  "domain": "直播带货",
+  "task": "流程自动化"
+ },
+ {
+  "n": 656,
+  "name": "kele_innov_656_livestream_template",
+  "title": "直播带货模板沉淀",
+  "domain": "直播带货",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 657,
+  "name": "kele_innov_657_livestream_case",
+  "title": "直播带货案例包装",
+  "domain": "直播带货",
+  "task": "案例包装"
+ },
+ {
+  "n": 658,
+  "name": "kele_innov_658_livestream_followup",
+  "title": "直播带货跟进提醒",
+  "domain": "直播带货",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 659,
+  "name": "kele_innov_659_livestream_cost",
+  "title": "直播带货成本核算",
+  "domain": "直播带货",
+  "task": "成本核算"
+ },
+ {
+  "n": 660,
+  "name": "kele_innov_660_livestream_publish",
+  "title": "直播带货发布清单",
+  "domain": "直播带货",
+  "task": "发布清单"
+ },
+ {
+  "n": 661,
+  "name": "kele_innov_661_shortvideo_clarify",
+  "title": "短视频代运营需求澄清",
+  "domain": "短视频代运营",
+  "task": "需求澄清"
+ },
+ {
+  "n": 662,
+  "name": "kele_innov_662_shortvideo_spec",
+  "title": "短视频代运营规格编写",
+  "domain": "短视频代运营",
+  "task": "规格编写"
+ },
+ {
+  "n": 663,
+  "name": "kele_innov_663_shortvideo_quote",
+  "title": "短视频代运营报价估算",
+  "domain": "短视频代运营",
+  "task": "报价估算"
+ },
+ {
+  "n": 664,
+  "name": "kele_innov_664_shortvideo_schedule",
+  "title": "短视频代运营排期计划",
+  "domain": "短视频代运营",
+  "task": "排期计划"
+ },
+ {
+  "n": 665,
+  "name": "kele_innov_665_shortvideo_materials",
+  "title": "短视频代运营素材清单",
+  "domain": "短视频代运营",
+  "task": "素材清单"
+ },
+ {
+  "n": 666,
+  "name": "kele_innov_666_shortvideo_draft",
+  "title": "短视频代运营初稿生成",
+  "domain": "短视频代运营",
+  "task": "初稿生成"
+ },
+ {
+  "n": 667,
+  "name": "kele_innov_667_shortvideo_qc",
+  "title": "短视频代运营质量检查",
+  "domain": "短视频代运营",
+  "task": "质量检查"
+ },
+ {
+  "n": 668,
+  "name": "kele_innov_668_shortvideo_accept",
+  "title": "短视频代运营证据验收",
+  "domain": "短视频代运营",
+  "task": "证据验收"
+ },
+ {
+  "n": 669,
+  "name": "kele_innov_669_shortvideo_communicate",
+  "title": "短视频代运营客户沟通",
+  "domain": "短视频代运营",
+  "task": "客户沟通"
+ },
+ {
+  "n": 670,
+  "name": "kele_innov_670_shortvideo_deliver",
+  "title": "短视频代运营交付打包",
+  "domain": "短视频代运营",
+  "task": "交付打包"
+ },
+ {
+  "n": 671,
+  "name": "kele_innov_671_shortvideo_review",
+  "title": "短视频代运营复盘改进",
+  "domain": "短视频代运营",
+  "task": "复盘改进"
+ },
+ {
+  "n": 672,
+  "name": "kele_innov_672_shortvideo_risk",
+  "title": "短视频代运营风险排查",
+  "domain": "短视频代运营",
+  "task": "风险排查"
+ },
+ {
+  "n": 673,
+  "name": "kele_innov_673_shortvideo_data_review",
+  "title": "短视频代运营数据复盘",
+  "domain": "短视频代运营",
+  "task": "数据复盘"
+ },
+ {
+  "n": 674,
+  "name": "kele_innov_674_shortvideo_copy",
+  "title": "短视频代运营文案优化",
+  "domain": "短视频代运营",
+  "task": "文案优化"
+ },
+ {
+  "n": 675,
+  "name": "kele_innov_675_shortvideo_automation",
+  "title": "短视频代运营流程自动化",
+  "domain": "短视频代运营",
+  "task": "流程自动化"
+ },
+ {
+  "n": 676,
+  "name": "kele_innov_676_shortvideo_template",
+  "title": "短视频代运营模板沉淀",
+  "domain": "短视频代运营",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 677,
+  "name": "kele_innov_677_shortvideo_case",
+  "title": "短视频代运营案例包装",
+  "domain": "短视频代运营",
+  "task": "案例包装"
+ },
+ {
+  "n": 678,
+  "name": "kele_innov_678_shortvideo_followup",
+  "title": "短视频代运营跟进提醒",
+  "domain": "短视频代运营",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 679,
+  "name": "kele_innov_679_shortvideo_cost",
+  "title": "短视频代运营成本核算",
+  "domain": "短视频代运营",
+  "task": "成本核算"
+ },
+ {
+  "n": 680,
+  "name": "kele_innov_680_shortvideo_publish",
+  "title": "短视频代运营发布清单",
+  "domain": "短视频代运营",
+  "task": "发布清单"
+ },
+ {
+  "n": 681,
+  "name": "kele_innov_681_brand_clarify",
+  "title": "品牌设计需求澄清",
+  "domain": "品牌设计",
+  "task": "需求澄清"
+ },
+ {
+  "n": 682,
+  "name": "kele_innov_682_brand_spec",
+  "title": "品牌设计规格编写",
+  "domain": "品牌设计",
+  "task": "规格编写"
+ },
+ {
+  "n": 683,
+  "name": "kele_innov_683_brand_quote",
+  "title": "品牌设计报价估算",
+  "domain": "品牌设计",
+  "task": "报价估算"
+ },
+ {
+  "n": 684,
+  "name": "kele_innov_684_brand_schedule",
+  "title": "品牌设计排期计划",
+  "domain": "品牌设计",
+  "task": "排期计划"
+ },
+ {
+  "n": 685,
+  "name": "kele_innov_685_brand_materials",
+  "title": "品牌设计素材清单",
+  "domain": "品牌设计",
+  "task": "素材清单"
+ },
+ {
+  "n": 686,
+  "name": "kele_innov_686_brand_draft",
+  "title": "品牌设计初稿生成",
+  "domain": "品牌设计",
+  "task": "初稿生成"
+ },
+ {
+  "n": 687,
+  "name": "kele_innov_687_brand_qc",
+  "title": "品牌设计质量检查",
+  "domain": "品牌设计",
+  "task": "质量检查"
+ },
+ {
+  "n": 688,
+  "name": "kele_innov_688_brand_accept",
+  "title": "品牌设计证据验收",
+  "domain": "品牌设计",
+  "task": "证据验收"
+ },
+ {
+  "n": 689,
+  "name": "kele_innov_689_brand_communicate",
+  "title": "品牌设计客户沟通",
+  "domain": "品牌设计",
+  "task": "客户沟通"
+ },
+ {
+  "n": 690,
+  "name": "kele_innov_690_brand_deliver",
+  "title": "品牌设计交付打包",
+  "domain": "品牌设计",
+  "task": "交付打包"
+ },
+ {
+  "n": 691,
+  "name": "kele_innov_691_brand_review",
+  "title": "品牌设计复盘改进",
+  "domain": "品牌设计",
+  "task": "复盘改进"
+ },
+ {
+  "n": 692,
+  "name": "kele_innov_692_brand_risk",
+  "title": "品牌设计风险排查",
+  "domain": "品牌设计",
+  "task": "风险排查"
+ },
+ {
+  "n": 693,
+  "name": "kele_innov_693_brand_data_review",
+  "title": "品牌设计数据复盘",
+  "domain": "品牌设计",
+  "task": "数据复盘"
+ },
+ {
+  "n": 694,
+  "name": "kele_innov_694_brand_copy",
+  "title": "品牌设计文案优化",
+  "domain": "品牌设计",
+  "task": "文案优化"
+ },
+ {
+  "n": 695,
+  "name": "kele_innov_695_brand_automation",
+  "title": "品牌设计流程自动化",
+  "domain": "品牌设计",
+  "task": "流程自动化"
+ },
+ {
+  "n": 696,
+  "name": "kele_innov_696_brand_template",
+  "title": "品牌设计模板沉淀",
+  "domain": "品牌设计",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 697,
+  "name": "kele_innov_697_brand_case",
+  "title": "品牌设计案例包装",
+  "domain": "品牌设计",
+  "task": "案例包装"
+ },
+ {
+  "n": 698,
+  "name": "kele_innov_698_brand_followup",
+  "title": "品牌设计跟进提醒",
+  "domain": "品牌设计",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 699,
+  "name": "kele_innov_699_brand_cost",
+  "title": "品牌设计成本核算",
+  "domain": "品牌设计",
+  "task": "成本核算"
+ },
+ {
+  "n": 700,
+  "name": "kele_innov_700_brand_publish",
+  "title": "品牌设计发布清单",
+  "domain": "品牌设计",
+  "task": "发布清单"
+ },
+ {
+  "n": 701,
+  "name": "kele_innov_701_packaging_clarify",
+  "title": "包装设计需求澄清",
+  "domain": "包装设计",
+  "task": "需求澄清"
+ },
+ {
+  "n": 702,
+  "name": "kele_innov_702_packaging_spec",
+  "title": "包装设计规格编写",
+  "domain": "包装设计",
+  "task": "规格编写"
+ },
+ {
+  "n": 703,
+  "name": "kele_innov_703_packaging_quote",
+  "title": "包装设计报价估算",
+  "domain": "包装设计",
+  "task": "报价估算"
+ },
+ {
+  "n": 704,
+  "name": "kele_innov_704_packaging_schedule",
+  "title": "包装设计排期计划",
+  "domain": "包装设计",
+  "task": "排期计划"
+ },
+ {
+  "n": 705,
+  "name": "kele_innov_705_packaging_materials",
+  "title": "包装设计素材清单",
+  "domain": "包装设计",
+  "task": "素材清单"
+ },
+ {
+  "n": 706,
+  "name": "kele_innov_706_packaging_draft",
+  "title": "包装设计初稿生成",
+  "domain": "包装设计",
+  "task": "初稿生成"
+ },
+ {
+  "n": 707,
+  "name": "kele_innov_707_packaging_qc",
+  "title": "包装设计质量检查",
+  "domain": "包装设计",
+  "task": "质量检查"
+ },
+ {
+  "n": 708,
+  "name": "kele_innov_708_packaging_accept",
+  "title": "包装设计证据验收",
+  "domain": "包装设计",
+  "task": "证据验收"
+ },
+ {
+  "n": 709,
+  "name": "kele_innov_709_packaging_communicate",
+  "title": "包装设计客户沟通",
+  "domain": "包装设计",
+  "task": "客户沟通"
+ },
+ {
+  "n": 710,
+  "name": "kele_innov_710_packaging_deliver",
+  "title": "包装设计交付打包",
+  "domain": "包装设计",
+  "task": "交付打包"
+ },
+ {
+  "n": 711,
+  "name": "kele_innov_711_packaging_review",
+  "title": "包装设计复盘改进",
+  "domain": "包装设计",
+  "task": "复盘改进"
+ },
+ {
+  "n": 712,
+  "name": "kele_innov_712_packaging_risk",
+  "title": "包装设计风险排查",
+  "domain": "包装设计",
+  "task": "风险排查"
+ },
+ {
+  "n": 713,
+  "name": "kele_innov_713_packaging_data_review",
+  "title": "包装设计数据复盘",
+  "domain": "包装设计",
+  "task": "数据复盘"
+ },
+ {
+  "n": 714,
+  "name": "kele_innov_714_packaging_copy",
+  "title": "包装设计文案优化",
+  "domain": "包装设计",
+  "task": "文案优化"
+ },
+ {
+  "n": 715,
+  "name": "kele_innov_715_packaging_automation",
+  "title": "包装设计流程自动化",
+  "domain": "包装设计",
+  "task": "流程自动化"
+ },
+ {
+  "n": 716,
+  "name": "kele_innov_716_packaging_template",
+  "title": "包装设计模板沉淀",
+  "domain": "包装设计",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 717,
+  "name": "kele_innov_717_packaging_case",
+  "title": "包装设计案例包装",
+  "domain": "包装设计",
+  "task": "案例包装"
+ },
+ {
+  "n": 718,
+  "name": "kele_innov_718_packaging_followup",
+  "title": "包装设计跟进提醒",
+  "domain": "包装设计",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 719,
+  "name": "kele_innov_719_packaging_cost",
+  "title": "包装设计成本核算",
+  "domain": "包装设计",
+  "task": "成本核算"
+ },
+ {
+  "n": 720,
+  "name": "kele_innov_720_packaging_publish",
+  "title": "包装设计发布清单",
+  "domain": "包装设计",
+  "task": "发布清单"
+ },
+ {
+  "n": 721,
+  "name": "kele_innov_721_ppt_clarify",
+  "title": "PPT汇报需求澄清",
+  "domain": "PPT汇报",
+  "task": "需求澄清"
+ },
+ {
+  "n": 722,
+  "name": "kele_innov_722_ppt_spec",
+  "title": "PPT汇报规格编写",
+  "domain": "PPT汇报",
+  "task": "规格编写"
+ },
+ {
+  "n": 723,
+  "name": "kele_innov_723_ppt_quote",
+  "title": "PPT汇报报价估算",
+  "domain": "PPT汇报",
+  "task": "报价估算"
+ },
+ {
+  "n": 724,
+  "name": "kele_innov_724_ppt_schedule",
+  "title": "PPT汇报排期计划",
+  "domain": "PPT汇报",
+  "task": "排期计划"
+ },
+ {
+  "n": 725,
+  "name": "kele_innov_725_ppt_materials",
+  "title": "PPT汇报素材清单",
+  "domain": "PPT汇报",
+  "task": "素材清单"
+ },
+ {
+  "n": 726,
+  "name": "kele_innov_726_ppt_draft",
+  "title": "PPT汇报初稿生成",
+  "domain": "PPT汇报",
+  "task": "初稿生成"
+ },
+ {
+  "n": 727,
+  "name": "kele_innov_727_ppt_qc",
+  "title": "PPT汇报质量检查",
+  "domain": "PPT汇报",
+  "task": "质量检查"
+ },
+ {
+  "n": 728,
+  "name": "kele_innov_728_ppt_accept",
+  "title": "PPT汇报证据验收",
+  "domain": "PPT汇报",
+  "task": "证据验收"
+ },
+ {
+  "n": 729,
+  "name": "kele_innov_729_ppt_communicate",
+  "title": "PPT汇报客户沟通",
+  "domain": "PPT汇报",
+  "task": "客户沟通"
+ },
+ {
+  "n": 730,
+  "name": "kele_innov_730_ppt_deliver",
+  "title": "PPT汇报交付打包",
+  "domain": "PPT汇报",
+  "task": "交付打包"
+ },
+ {
+  "n": 731,
+  "name": "kele_innov_731_ppt_review",
+  "title": "PPT汇报复盘改进",
+  "domain": "PPT汇报",
+  "task": "复盘改进"
+ },
+ {
+  "n": 732,
+  "name": "kele_innov_732_ppt_risk",
+  "title": "PPT汇报风险排查",
+  "domain": "PPT汇报",
+  "task": "风险排查"
+ },
+ {
+  "n": 733,
+  "name": "kele_innov_733_ppt_data_review",
+  "title": "PPT汇报数据复盘",
+  "domain": "PPT汇报",
+  "task": "数据复盘"
+ },
+ {
+  "n": 734,
+  "name": "kele_innov_734_ppt_copy",
+  "title": "PPT汇报文案优化",
+  "domain": "PPT汇报",
+  "task": "文案优化"
+ },
+ {
+  "n": 735,
+  "name": "kele_innov_735_ppt_automation",
+  "title": "PPT汇报流程自动化",
+  "domain": "PPT汇报",
+  "task": "流程自动化"
+ },
+ {
+  "n": 736,
+  "name": "kele_innov_736_ppt_template",
+  "title": "PPT汇报模板沉淀",
+  "domain": "PPT汇报",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 737,
+  "name": "kele_innov_737_ppt_case",
+  "title": "PPT汇报案例包装",
+  "domain": "PPT汇报",
+  "task": "案例包装"
+ },
+ {
+  "n": 738,
+  "name": "kele_innov_738_ppt_followup",
+  "title": "PPT汇报跟进提醒",
+  "domain": "PPT汇报",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 739,
+  "name": "kele_innov_739_ppt_cost",
+  "title": "PPT汇报成本核算",
+  "domain": "PPT汇报",
+  "task": "成本核算"
+ },
+ {
+  "n": 740,
+  "name": "kele_innov_740_ppt_publish",
+  "title": "PPT汇报发布清单",
+  "domain": "PPT汇报",
+  "task": "发布清单"
+ },
+ {
+  "n": 741,
+  "name": "kele_innov_741_jobhunt_clarify",
+  "title": "简历求职需求澄清",
+  "domain": "简历求职",
+  "task": "需求澄清"
+ },
+ {
+  "n": 742,
+  "name": "kele_innov_742_jobhunt_spec",
+  "title": "简历求职规格编写",
+  "domain": "简历求职",
+  "task": "规格编写"
+ },
+ {
+  "n": 743,
+  "name": "kele_innov_743_jobhunt_quote",
+  "title": "简历求职报价估算",
+  "domain": "简历求职",
+  "task": "报价估算"
+ },
+ {
+  "n": 744,
+  "name": "kele_innov_744_jobhunt_schedule",
+  "title": "简历求职排期计划",
+  "domain": "简历求职",
+  "task": "排期计划"
+ },
+ {
+  "n": 745,
+  "name": "kele_innov_745_jobhunt_materials",
+  "title": "简历求职素材清单",
+  "domain": "简历求职",
+  "task": "素材清单"
+ },
+ {
+  "n": 746,
+  "name": "kele_innov_746_jobhunt_draft",
+  "title": "简历求职初稿生成",
+  "domain": "简历求职",
+  "task": "初稿生成"
+ },
+ {
+  "n": 747,
+  "name": "kele_innov_747_jobhunt_qc",
+  "title": "简历求职质量检查",
+  "domain": "简历求职",
+  "task": "质量检查"
+ },
+ {
+  "n": 748,
+  "name": "kele_innov_748_jobhunt_accept",
+  "title": "简历求职证据验收",
+  "domain": "简历求职",
+  "task": "证据验收"
+ },
+ {
+  "n": 749,
+  "name": "kele_innov_749_jobhunt_communicate",
+  "title": "简历求职客户沟通",
+  "domain": "简历求职",
+  "task": "客户沟通"
+ },
+ {
+  "n": 750,
+  "name": "kele_innov_750_jobhunt_deliver",
+  "title": "简历求职交付打包",
+  "domain": "简历求职",
+  "task": "交付打包"
+ },
+ {
+  "n": 751,
+  "name": "kele_innov_751_jobhunt_review",
+  "title": "简历求职复盘改进",
+  "domain": "简历求职",
+  "task": "复盘改进"
+ },
+ {
+  "n": 752,
+  "name": "kele_innov_752_jobhunt_risk",
+  "title": "简历求职风险排查",
+  "domain": "简历求职",
+  "task": "风险排查"
+ },
+ {
+  "n": 753,
+  "name": "kele_innov_753_jobhunt_data_review",
+  "title": "简历求职数据复盘",
+  "domain": "简历求职",
+  "task": "数据复盘"
+ },
+ {
+  "n": 754,
+  "name": "kele_innov_754_jobhunt_copy",
+  "title": "简历求职文案优化",
+  "domain": "简历求职",
+  "task": "文案优化"
+ },
+ {
+  "n": 755,
+  "name": "kele_innov_755_jobhunt_automation",
+  "title": "简历求职流程自动化",
+  "domain": "简历求职",
+  "task": "流程自动化"
+ },
+ {
+  "n": 756,
+  "name": "kele_innov_756_jobhunt_template",
+  "title": "简历求职模板沉淀",
+  "domain": "简历求职",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 757,
+  "name": "kele_innov_757_jobhunt_case",
+  "title": "简历求职案例包装",
+  "domain": "简历求职",
+  "task": "案例包装"
+ },
+ {
+  "n": 758,
+  "name": "kele_innov_758_jobhunt_followup",
+  "title": "简历求职跟进提醒",
+  "domain": "简历求职",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 759,
+  "name": "kele_innov_759_jobhunt_cost",
+  "title": "简历求职成本核算",
+  "domain": "简历求职",
+  "task": "成本核算"
+ },
+ {
+  "n": 760,
+  "name": "kele_innov_760_jobhunt_publish",
+  "title": "简历求职发布清单",
+  "domain": "简历求职",
+  "task": "发布清单"
+ },
+ {
+  "n": 761,
+  "name": "kele_innov_761_ai_service_clarify",
+  "title": "AI客服需求澄清",
+  "domain": "AI客服",
+  "task": "需求澄清"
+ },
+ {
+  "n": 762,
+  "name": "kele_innov_762_ai_service_spec",
+  "title": "AI客服规格编写",
+  "domain": "AI客服",
+  "task": "规格编写"
+ },
+ {
+  "n": 763,
+  "name": "kele_innov_763_ai_service_quote",
+  "title": "AI客服报价估算",
+  "domain": "AI客服",
+  "task": "报价估算"
+ },
+ {
+  "n": 764,
+  "name": "kele_innov_764_ai_service_schedule",
+  "title": "AI客服排期计划",
+  "domain": "AI客服",
+  "task": "排期计划"
+ },
+ {
+  "n": 765,
+  "name": "kele_innov_765_ai_service_materials",
+  "title": "AI客服素材清单",
+  "domain": "AI客服",
+  "task": "素材清单"
+ },
+ {
+  "n": 766,
+  "name": "kele_innov_766_ai_service_draft",
+  "title": "AI客服初稿生成",
+  "domain": "AI客服",
+  "task": "初稿生成"
+ },
+ {
+  "n": 767,
+  "name": "kele_innov_767_ai_service_qc",
+  "title": "AI客服质量检查",
+  "domain": "AI客服",
+  "task": "质量检查"
+ },
+ {
+  "n": 768,
+  "name": "kele_innov_768_ai_service_accept",
+  "title": "AI客服证据验收",
+  "domain": "AI客服",
+  "task": "证据验收"
+ },
+ {
+  "n": 769,
+  "name": "kele_innov_769_ai_service_communicate",
+  "title": "AI客服客户沟通",
+  "domain": "AI客服",
+  "task": "客户沟通"
+ },
+ {
+  "n": 770,
+  "name": "kele_innov_770_ai_service_deliver",
+  "title": "AI客服交付打包",
+  "domain": "AI客服",
+  "task": "交付打包"
+ },
+ {
+  "n": 771,
+  "name": "kele_innov_771_ai_service_review",
+  "title": "AI客服复盘改进",
+  "domain": "AI客服",
+  "task": "复盘改进"
+ },
+ {
+  "n": 772,
+  "name": "kele_innov_772_ai_service_risk",
+  "title": "AI客服风险排查",
+  "domain": "AI客服",
+  "task": "风险排查"
+ },
+ {
+  "n": 773,
+  "name": "kele_innov_773_ai_service_data_review",
+  "title": "AI客服数据复盘",
+  "domain": "AI客服",
+  "task": "数据复盘"
+ },
+ {
+  "n": 774,
+  "name": "kele_innov_774_ai_service_copy",
+  "title": "AI客服文案优化",
+  "domain": "AI客服",
+  "task": "文案优化"
+ },
+ {
+  "n": 775,
+  "name": "kele_innov_775_ai_service_automation",
+  "title": "AI客服流程自动化",
+  "domain": "AI客服",
+  "task": "流程自动化"
+ },
+ {
+  "n": 776,
+  "name": "kele_innov_776_ai_service_template",
+  "title": "AI客服模板沉淀",
+  "domain": "AI客服",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 777,
+  "name": "kele_innov_777_ai_service_case",
+  "title": "AI客服案例包装",
+  "domain": "AI客服",
+  "task": "案例包装"
+ },
+ {
+  "n": 778,
+  "name": "kele_innov_778_ai_service_followup",
+  "title": "AI客服跟进提醒",
+  "domain": "AI客服",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 779,
+  "name": "kele_innov_779_ai_service_cost",
+  "title": "AI客服成本核算",
+  "domain": "AI客服",
+  "task": "成本核算"
+ },
+ {
+  "n": 780,
+  "name": "kele_innov_780_ai_service_publish",
+  "title": "AI客服发布清单",
+  "domain": "AI客服",
+  "task": "发布清单"
+ },
+ {
+  "n": 781,
+  "name": "kele_innov_781_knowledge_clarify",
+  "title": "知识库问答需求澄清",
+  "domain": "知识库问答",
+  "task": "需求澄清"
+ },
+ {
+  "n": 782,
+  "name": "kele_innov_782_knowledge_spec",
+  "title": "知识库问答规格编写",
+  "domain": "知识库问答",
+  "task": "规格编写"
+ },
+ {
+  "n": 783,
+  "name": "kele_innov_783_knowledge_quote",
+  "title": "知识库问答报价估算",
+  "domain": "知识库问答",
+  "task": "报价估算"
+ },
+ {
+  "n": 784,
+  "name": "kele_innov_784_knowledge_schedule",
+  "title": "知识库问答排期计划",
+  "domain": "知识库问答",
+  "task": "排期计划"
+ },
+ {
+  "n": 785,
+  "name": "kele_innov_785_knowledge_materials",
+  "title": "知识库问答素材清单",
+  "domain": "知识库问答",
+  "task": "素材清单"
+ },
+ {
+  "n": 786,
+  "name": "kele_innov_786_knowledge_draft",
+  "title": "知识库问答初稿生成",
+  "domain": "知识库问答",
+  "task": "初稿生成"
+ },
+ {
+  "n": 787,
+  "name": "kele_innov_787_knowledge_qc",
+  "title": "知识库问答质量检查",
+  "domain": "知识库问答",
+  "task": "质量检查"
+ },
+ {
+  "n": 788,
+  "name": "kele_innov_788_knowledge_accept",
+  "title": "知识库问答证据验收",
+  "domain": "知识库问答",
+  "task": "证据验收"
+ },
+ {
+  "n": 789,
+  "name": "kele_innov_789_knowledge_communicate",
+  "title": "知识库问答客户沟通",
+  "domain": "知识库问答",
+  "task": "客户沟通"
+ },
+ {
+  "n": 790,
+  "name": "kele_innov_790_knowledge_deliver",
+  "title": "知识库问答交付打包",
+  "domain": "知识库问答",
+  "task": "交付打包"
+ },
+ {
+  "n": 791,
+  "name": "kele_innov_791_knowledge_review",
+  "title": "知识库问答复盘改进",
+  "domain": "知识库问答",
+  "task": "复盘改进"
+ },
+ {
+  "n": 792,
+  "name": "kele_innov_792_knowledge_risk",
+  "title": "知识库问答风险排查",
+  "domain": "知识库问答",
+  "task": "风险排查"
+ },
+ {
+  "n": 793,
+  "name": "kele_innov_793_knowledge_data_review",
+  "title": "知识库问答数据复盘",
+  "domain": "知识库问答",
+  "task": "数据复盘"
+ },
+ {
+  "n": 794,
+  "name": "kele_innov_794_knowledge_copy",
+  "title": "知识库问答文案优化",
+  "domain": "知识库问答",
+  "task": "文案优化"
+ },
+ {
+  "n": 795,
+  "name": "kele_innov_795_knowledge_automation",
+  "title": "知识库问答流程自动化",
+  "domain": "知识库问答",
+  "task": "流程自动化"
+ },
+ {
+  "n": 796,
+  "name": "kele_innov_796_knowledge_template",
+  "title": "知识库问答模板沉淀",
+  "domain": "知识库问答",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 797,
+  "name": "kele_innov_797_knowledge_case",
+  "title": "知识库问答案例包装",
+  "domain": "知识库问答",
+  "task": "案例包装"
+ },
+ {
+  "n": 798,
+  "name": "kele_innov_798_knowledge_followup",
+  "title": "知识库问答跟进提醒",
+  "domain": "知识库问答",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 799,
+  "name": "kele_innov_799_knowledge_cost",
+  "title": "知识库问答成本核算",
+  "domain": "知识库问答",
+  "task": "成本核算"
+ },
+ {
+  "n": 800,
+  "name": "kele_innov_800_knowledge_publish",
+  "title": "知识库问答发布清单",
+  "domain": "知识库问答",
+  "task": "发布清单"
+ },
+ {
+  "n": 801,
+  "name": "kele_innov_801_data_report_clarify",
+  "title": "数据报表需求澄清",
+  "domain": "数据报表",
+  "task": "需求澄清"
+ },
+ {
+  "n": 802,
+  "name": "kele_innov_802_data_report_spec",
+  "title": "数据报表规格编写",
+  "domain": "数据报表",
+  "task": "规格编写"
+ },
+ {
+  "n": 803,
+  "name": "kele_innov_803_data_report_quote",
+  "title": "数据报表报价估算",
+  "domain": "数据报表",
+  "task": "报价估算"
+ },
+ {
+  "n": 804,
+  "name": "kele_innov_804_data_report_schedule",
+  "title": "数据报表排期计划",
+  "domain": "数据报表",
+  "task": "排期计划"
+ },
+ {
+  "n": 805,
+  "name": "kele_innov_805_data_report_materials",
+  "title": "数据报表素材清单",
+  "domain": "数据报表",
+  "task": "素材清单"
+ },
+ {
+  "n": 806,
+  "name": "kele_innov_806_data_report_draft",
+  "title": "数据报表初稿生成",
+  "domain": "数据报表",
+  "task": "初稿生成"
+ },
+ {
+  "n": 807,
+  "name": "kele_innov_807_data_report_qc",
+  "title": "数据报表质量检查",
+  "domain": "数据报表",
+  "task": "质量检查"
+ },
+ {
+  "n": 808,
+  "name": "kele_innov_808_data_report_accept",
+  "title": "数据报表证据验收",
+  "domain": "数据报表",
+  "task": "证据验收"
+ },
+ {
+  "n": 809,
+  "name": "kele_innov_809_data_report_communicate",
+  "title": "数据报表客户沟通",
+  "domain": "数据报表",
+  "task": "客户沟通"
+ },
+ {
+  "n": 810,
+  "name": "kele_innov_810_data_report_deliver",
+  "title": "数据报表交付打包",
+  "domain": "数据报表",
+  "task": "交付打包"
+ },
+ {
+  "n": 811,
+  "name": "kele_innov_811_data_report_review",
+  "title": "数据报表复盘改进",
+  "domain": "数据报表",
+  "task": "复盘改进"
+ },
+ {
+  "n": 812,
+  "name": "kele_innov_812_data_report_risk",
+  "title": "数据报表风险排查",
+  "domain": "数据报表",
+  "task": "风险排查"
+ },
+ {
+  "n": 813,
+  "name": "kele_innov_813_data_report_data_review",
+  "title": "数据报表数据复盘",
+  "domain": "数据报表",
+  "task": "数据复盘"
+ },
+ {
+  "n": 814,
+  "name": "kele_innov_814_data_report_copy",
+  "title": "数据报表文案优化",
+  "domain": "数据报表",
+  "task": "文案优化"
+ },
+ {
+  "n": 815,
+  "name": "kele_innov_815_data_report_automation",
+  "title": "数据报表流程自动化",
+  "domain": "数据报表",
+  "task": "流程自动化"
+ },
+ {
+  "n": 816,
+  "name": "kele_innov_816_data_report_template",
+  "title": "数据报表模板沉淀",
+  "domain": "数据报表",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 817,
+  "name": "kele_innov_817_data_report_case",
+  "title": "数据报表案例包装",
+  "domain": "数据报表",
+  "task": "案例包装"
+ },
+ {
+  "n": 818,
+  "name": "kele_innov_818_data_report_followup",
+  "title": "数据报表跟进提醒",
+  "domain": "数据报表",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 819,
+  "name": "kele_innov_819_data_report_cost",
+  "title": "数据报表成本核算",
+  "domain": "数据报表",
+  "task": "成本核算"
+ },
+ {
+  "n": 820,
+  "name": "kele_innov_820_data_report_publish",
+  "title": "数据报表发布清单",
+  "domain": "数据报表",
+  "task": "发布清单"
+ },
+ {
+  "n": 821,
+  "name": "kele_innov_821_meeting_clarify",
+  "title": "会议纪要需求澄清",
+  "domain": "会议纪要",
+  "task": "需求澄清"
+ },
+ {
+  "n": 822,
+  "name": "kele_innov_822_meeting_spec",
+  "title": "会议纪要规格编写",
+  "domain": "会议纪要",
+  "task": "规格编写"
+ },
+ {
+  "n": 823,
+  "name": "kele_innov_823_meeting_quote",
+  "title": "会议纪要报价估算",
+  "domain": "会议纪要",
+  "task": "报价估算"
+ },
+ {
+  "n": 824,
+  "name": "kele_innov_824_meeting_schedule",
+  "title": "会议纪要排期计划",
+  "domain": "会议纪要",
+  "task": "排期计划"
+ },
+ {
+  "n": 825,
+  "name": "kele_innov_825_meeting_materials",
+  "title": "会议纪要素材清单",
+  "domain": "会议纪要",
+  "task": "素材清单"
+ },
+ {
+  "n": 826,
+  "name": "kele_innov_826_meeting_draft",
+  "title": "会议纪要初稿生成",
+  "domain": "会议纪要",
+  "task": "初稿生成"
+ },
+ {
+  "n": 827,
+  "name": "kele_innov_827_meeting_qc",
+  "title": "会议纪要质量检查",
+  "domain": "会议纪要",
+  "task": "质量检查"
+ },
+ {
+  "n": 828,
+  "name": "kele_innov_828_meeting_accept",
+  "title": "会议纪要证据验收",
+  "domain": "会议纪要",
+  "task": "证据验收"
+ },
+ {
+  "n": 829,
+  "name": "kele_innov_829_meeting_communicate",
+  "title": "会议纪要客户沟通",
+  "domain": "会议纪要",
+  "task": "客户沟通"
+ },
+ {
+  "n": 830,
+  "name": "kele_innov_830_meeting_deliver",
+  "title": "会议纪要交付打包",
+  "domain": "会议纪要",
+  "task": "交付打包"
+ },
+ {
+  "n": 831,
+  "name": "kele_innov_831_meeting_review",
+  "title": "会议纪要复盘改进",
+  "domain": "会议纪要",
+  "task": "复盘改进"
+ },
+ {
+  "n": 832,
+  "name": "kele_innov_832_meeting_risk",
+  "title": "会议纪要风险排查",
+  "domain": "会议纪要",
+  "task": "风险排查"
+ },
+ {
+  "n": 833,
+  "name": "kele_innov_833_meeting_data_review",
+  "title": "会议纪要数据复盘",
+  "domain": "会议纪要",
+  "task": "数据复盘"
+ },
+ {
+  "n": 834,
+  "name": "kele_innov_834_meeting_copy",
+  "title": "会议纪要文案优化",
+  "domain": "会议纪要",
+  "task": "文案优化"
+ },
+ {
+  "n": 835,
+  "name": "kele_innov_835_meeting_automation",
+  "title": "会议纪要流程自动化",
+  "domain": "会议纪要",
+  "task": "流程自动化"
+ },
+ {
+  "n": 836,
+  "name": "kele_innov_836_meeting_template",
+  "title": "会议纪要模板沉淀",
+  "domain": "会议纪要",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 837,
+  "name": "kele_innov_837_meeting_case",
+  "title": "会议纪要案例包装",
+  "domain": "会议纪要",
+  "task": "案例包装"
+ },
+ {
+  "n": 838,
+  "name": "kele_innov_838_meeting_followup",
+  "title": "会议纪要跟进提醒",
+  "domain": "会议纪要",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 839,
+  "name": "kele_innov_839_meeting_cost",
+  "title": "会议纪要成本核算",
+  "domain": "会议纪要",
+  "task": "成本核算"
+ },
+ {
+  "n": 840,
+  "name": "kele_innov_840_meeting_publish",
+  "title": "会议纪要发布清单",
+  "domain": "会议纪要",
+  "task": "发布清单"
+ },
+ {
+  "n": 841,
+  "name": "kele_innov_841_news_clarify",
+  "title": "新闻简报需求澄清",
+  "domain": "新闻简报",
+  "task": "需求澄清"
+ },
+ {
+  "n": 842,
+  "name": "kele_innov_842_news_spec",
+  "title": "新闻简报规格编写",
+  "domain": "新闻简报",
+  "task": "规格编写"
+ },
+ {
+  "n": 843,
+  "name": "kele_innov_843_news_quote",
+  "title": "新闻简报报价估算",
+  "domain": "新闻简报",
+  "task": "报价估算"
+ },
+ {
+  "n": 844,
+  "name": "kele_innov_844_news_schedule",
+  "title": "新闻简报排期计划",
+  "domain": "新闻简报",
+  "task": "排期计划"
+ },
+ {
+  "n": 845,
+  "name": "kele_innov_845_news_materials",
+  "title": "新闻简报素材清单",
+  "domain": "新闻简报",
+  "task": "素材清单"
+ },
+ {
+  "n": 846,
+  "name": "kele_innov_846_news_draft",
+  "title": "新闻简报初稿生成",
+  "domain": "新闻简报",
+  "task": "初稿生成"
+ },
+ {
+  "n": 847,
+  "name": "kele_innov_847_news_qc",
+  "title": "新闻简报质量检查",
+  "domain": "新闻简报",
+  "task": "质量检查"
+ },
+ {
+  "n": 848,
+  "name": "kele_innov_848_news_accept",
+  "title": "新闻简报证据验收",
+  "domain": "新闻简报",
+  "task": "证据验收"
+ },
+ {
+  "n": 849,
+  "name": "kele_innov_849_news_communicate",
+  "title": "新闻简报客户沟通",
+  "domain": "新闻简报",
+  "task": "客户沟通"
+ },
+ {
+  "n": 850,
+  "name": "kele_innov_850_news_deliver",
+  "title": "新闻简报交付打包",
+  "domain": "新闻简报",
+  "task": "交付打包"
+ },
+ {
+  "n": 851,
+  "name": "kele_innov_851_news_review",
+  "title": "新闻简报复盘改进",
+  "domain": "新闻简报",
+  "task": "复盘改进"
+ },
+ {
+  "n": 852,
+  "name": "kele_innov_852_news_risk",
+  "title": "新闻简报风险排查",
+  "domain": "新闻简报",
+  "task": "风险排查"
+ },
+ {
+  "n": 853,
+  "name": "kele_innov_853_news_data_review",
+  "title": "新闻简报数据复盘",
+  "domain": "新闻简报",
+  "task": "数据复盘"
+ },
+ {
+  "n": 854,
+  "name": "kele_innov_854_news_copy",
+  "title": "新闻简报文案优化",
+  "domain": "新闻简报",
+  "task": "文案优化"
+ },
+ {
+  "n": 855,
+  "name": "kele_innov_855_news_automation",
+  "title": "新闻简报流程自动化",
+  "domain": "新闻简报",
+  "task": "流程自动化"
+ },
+ {
+  "n": 856,
+  "name": "kele_innov_856_news_template",
+  "title": "新闻简报模板沉淀",
+  "domain": "新闻简报",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 857,
+  "name": "kele_innov_857_news_case",
+  "title": "新闻简报案例包装",
+  "domain": "新闻简报",
+  "task": "案例包装"
+ },
+ {
+  "n": 858,
+  "name": "kele_innov_858_news_followup",
+  "title": "新闻简报跟进提醒",
+  "domain": "新闻简报",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 859,
+  "name": "kele_innov_859_news_cost",
+  "title": "新闻简报成本核算",
+  "domain": "新闻简报",
+  "task": "成本核算"
+ },
+ {
+  "n": 860,
+  "name": "kele_innov_860_news_publish",
+  "title": "新闻简报发布清单",
+  "domain": "新闻简报",
+  "task": "发布清单"
+ },
+ {
+  "n": 861,
+  "name": "kele_innov_861_event_clarify",
+  "title": "活动策划需求澄清",
+  "domain": "活动策划",
+  "task": "需求澄清"
+ },
+ {
+  "n": 862,
+  "name": "kele_innov_862_event_spec",
+  "title": "活动策划规格编写",
+  "domain": "活动策划",
+  "task": "规格编写"
+ },
+ {
+  "n": 863,
+  "name": "kele_innov_863_event_quote",
+  "title": "活动策划报价估算",
+  "domain": "活动策划",
+  "task": "报价估算"
+ },
+ {
+  "n": 864,
+  "name": "kele_innov_864_event_schedule",
+  "title": "活动策划排期计划",
+  "domain": "活动策划",
+  "task": "排期计划"
+ },
+ {
+  "n": 865,
+  "name": "kele_innov_865_event_materials",
+  "title": "活动策划素材清单",
+  "domain": "活动策划",
+  "task": "素材清单"
+ },
+ {
+  "n": 866,
+  "name": "kele_innov_866_event_draft",
+  "title": "活动策划初稿生成",
+  "domain": "活动策划",
+  "task": "初稿生成"
+ },
+ {
+  "n": 867,
+  "name": "kele_innov_867_event_qc",
+  "title": "活动策划质量检查",
+  "domain": "活动策划",
+  "task": "质量检查"
+ },
+ {
+  "n": 868,
+  "name": "kele_innov_868_event_accept",
+  "title": "活动策划证据验收",
+  "domain": "活动策划",
+  "task": "证据验收"
+ },
+ {
+  "n": 869,
+  "name": "kele_innov_869_event_communicate",
+  "title": "活动策划客户沟通",
+  "domain": "活动策划",
+  "task": "客户沟通"
+ },
+ {
+  "n": 870,
+  "name": "kele_innov_870_event_deliver",
+  "title": "活动策划交付打包",
+  "domain": "活动策划",
+  "task": "交付打包"
+ },
+ {
+  "n": 871,
+  "name": "kele_innov_871_event_review",
+  "title": "活动策划复盘改进",
+  "domain": "活动策划",
+  "task": "复盘改进"
+ },
+ {
+  "n": 872,
+  "name": "kele_innov_872_event_risk",
+  "title": "活动策划风险排查",
+  "domain": "活动策划",
+  "task": "风险排查"
+ },
+ {
+  "n": 873,
+  "name": "kele_innov_873_event_data_review",
+  "title": "活动策划数据复盘",
+  "domain": "活动策划",
+  "task": "数据复盘"
+ },
+ {
+  "n": 874,
+  "name": "kele_innov_874_event_copy",
+  "title": "活动策划文案优化",
+  "domain": "活动策划",
+  "task": "文案优化"
+ },
+ {
+  "n": 875,
+  "name": "kele_innov_875_event_automation",
+  "title": "活动策划流程自动化",
+  "domain": "活动策划",
+  "task": "流程自动化"
+ },
+ {
+  "n": 876,
+  "name": "kele_innov_876_event_template",
+  "title": "活动策划模板沉淀",
+  "domain": "活动策划",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 877,
+  "name": "kele_innov_877_event_case",
+  "title": "活动策划案例包装",
+  "domain": "活动策划",
+  "task": "案例包装"
+ },
+ {
+  "n": 878,
+  "name": "kele_innov_878_event_followup",
+  "title": "活动策划跟进提醒",
+  "domain": "活动策划",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 879,
+  "name": "kele_innov_879_event_cost",
+  "title": "活动策划成本核算",
+  "domain": "活动策划",
+  "task": "成本核算"
+ },
+ {
+  "n": 880,
+  "name": "kele_innov_880_event_publish",
+  "title": "活动策划发布清单",
+  "domain": "活动策划",
+  "task": "发布清单"
+ },
+ {
+  "n": 881,
+  "name": "kele_innov_881_community_clarify",
+  "title": "社群运营需求澄清",
+  "domain": "社群运营",
+  "task": "需求澄清"
+ },
+ {
+  "n": 882,
+  "name": "kele_innov_882_community_spec",
+  "title": "社群运营规格编写",
+  "domain": "社群运营",
+  "task": "规格编写"
+ },
+ {
+  "n": 883,
+  "name": "kele_innov_883_community_quote",
+  "title": "社群运营报价估算",
+  "domain": "社群运营",
+  "task": "报价估算"
+ },
+ {
+  "n": 884,
+  "name": "kele_innov_884_community_schedule",
+  "title": "社群运营排期计划",
+  "domain": "社群运营",
+  "task": "排期计划"
+ },
+ {
+  "n": 885,
+  "name": "kele_innov_885_community_materials",
+  "title": "社群运营素材清单",
+  "domain": "社群运营",
+  "task": "素材清单"
+ },
+ {
+  "n": 886,
+  "name": "kele_innov_886_community_draft",
+  "title": "社群运营初稿生成",
+  "domain": "社群运营",
+  "task": "初稿生成"
+ },
+ {
+  "n": 887,
+  "name": "kele_innov_887_community_qc",
+  "title": "社群运营质量检查",
+  "domain": "社群运营",
+  "task": "质量检查"
+ },
+ {
+  "n": 888,
+  "name": "kele_innov_888_community_accept",
+  "title": "社群运营证据验收",
+  "domain": "社群运营",
+  "task": "证据验收"
+ },
+ {
+  "n": 889,
+  "name": "kele_innov_889_community_communicate",
+  "title": "社群运营客户沟通",
+  "domain": "社群运营",
+  "task": "客户沟通"
+ },
+ {
+  "n": 890,
+  "name": "kele_innov_890_community_deliver",
+  "title": "社群运营交付打包",
+  "domain": "社群运营",
+  "task": "交付打包"
+ },
+ {
+  "n": 891,
+  "name": "kele_innov_891_community_review",
+  "title": "社群运营复盘改进",
+  "domain": "社群运营",
+  "task": "复盘改进"
+ },
+ {
+  "n": 892,
+  "name": "kele_innov_892_community_risk",
+  "title": "社群运营风险排查",
+  "domain": "社群运营",
+  "task": "风险排查"
+ },
+ {
+  "n": 893,
+  "name": "kele_innov_893_community_data_review",
+  "title": "社群运营数据复盘",
+  "domain": "社群运营",
+  "task": "数据复盘"
+ },
+ {
+  "n": 894,
+  "name": "kele_innov_894_community_copy",
+  "title": "社群运营文案优化",
+  "domain": "社群运营",
+  "task": "文案优化"
+ },
+ {
+  "n": 895,
+  "name": "kele_innov_895_community_automation",
+  "title": "社群运营流程自动化",
+  "domain": "社群运营",
+  "task": "流程自动化"
+ },
+ {
+  "n": 896,
+  "name": "kele_innov_896_community_template",
+  "title": "社群运营模板沉淀",
+  "domain": "社群运营",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 897,
+  "name": "kele_innov_897_community_case",
+  "title": "社群运营案例包装",
+  "domain": "社群运营",
+  "task": "案例包装"
+ },
+ {
+  "n": 898,
+  "name": "kele_innov_898_community_followup",
+  "title": "社群运营跟进提醒",
+  "domain": "社群运营",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 899,
+  "name": "kele_innov_899_community_cost",
+  "title": "社群运营成本核算",
+  "domain": "社群运营",
+  "task": "成本核算"
+ },
+ {
+  "n": 900,
+  "name": "kele_innov_900_community_publish",
+  "title": "社群运营发布清单",
+  "domain": "社群运营",
+  "task": "发布清单"
+ },
+ {
+  "n": 901,
+  "name": "kele_innov_901_private_domain_clarify",
+  "title": "私域转化需求澄清",
+  "domain": "私域转化",
+  "task": "需求澄清"
+ },
+ {
+  "n": 902,
+  "name": "kele_innov_902_private_domain_spec",
+  "title": "私域转化规格编写",
+  "domain": "私域转化",
+  "task": "规格编写"
+ },
+ {
+  "n": 903,
+  "name": "kele_innov_903_private_domain_quote",
+  "title": "私域转化报价估算",
+  "domain": "私域转化",
+  "task": "报价估算"
+ },
+ {
+  "n": 904,
+  "name": "kele_innov_904_private_domain_schedule",
+  "title": "私域转化排期计划",
+  "domain": "私域转化",
+  "task": "排期计划"
+ },
+ {
+  "n": 905,
+  "name": "kele_innov_905_private_domain_materials",
+  "title": "私域转化素材清单",
+  "domain": "私域转化",
+  "task": "素材清单"
+ },
+ {
+  "n": 906,
+  "name": "kele_innov_906_private_domain_draft",
+  "title": "私域转化初稿生成",
+  "domain": "私域转化",
+  "task": "初稿生成"
+ },
+ {
+  "n": 907,
+  "name": "kele_innov_907_private_domain_qc",
+  "title": "私域转化质量检查",
+  "domain": "私域转化",
+  "task": "质量检查"
+ },
+ {
+  "n": 908,
+  "name": "kele_innov_908_private_domain_accept",
+  "title": "私域转化证据验收",
+  "domain": "私域转化",
+  "task": "证据验收"
+ },
+ {
+  "n": 909,
+  "name": "kele_innov_909_private_domain_communicate",
+  "title": "私域转化客户沟通",
+  "domain": "私域转化",
+  "task": "客户沟通"
+ },
+ {
+  "n": 910,
+  "name": "kele_innov_910_private_domain_deliver",
+  "title": "私域转化交付打包",
+  "domain": "私域转化",
+  "task": "交付打包"
+ },
+ {
+  "n": 911,
+  "name": "kele_innov_911_private_domain_review",
+  "title": "私域转化复盘改进",
+  "domain": "私域转化",
+  "task": "复盘改进"
+ },
+ {
+  "n": 912,
+  "name": "kele_innov_912_private_domain_risk",
+  "title": "私域转化风险排查",
+  "domain": "私域转化",
+  "task": "风险排查"
+ },
+ {
+  "n": 913,
+  "name": "kele_innov_913_private_domain_data_review",
+  "title": "私域转化数据复盘",
+  "domain": "私域转化",
+  "task": "数据复盘"
+ },
+ {
+  "n": 914,
+  "name": "kele_innov_914_private_domain_copy",
+  "title": "私域转化文案优化",
+  "domain": "私域转化",
+  "task": "文案优化"
+ },
+ {
+  "n": 915,
+  "name": "kele_innov_915_private_domain_automation",
+  "title": "私域转化流程自动化",
+  "domain": "私域转化",
+  "task": "流程自动化"
+ },
+ {
+  "n": 916,
+  "name": "kele_innov_916_private_domain_template",
+  "title": "私域转化模板沉淀",
+  "domain": "私域转化",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 917,
+  "name": "kele_innov_917_private_domain_case",
+  "title": "私域转化案例包装",
+  "domain": "私域转化",
+  "task": "案例包装"
+ },
+ {
+  "n": 918,
+  "name": "kele_innov_918_private_domain_followup",
+  "title": "私域转化跟进提醒",
+  "domain": "私域转化",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 919,
+  "name": "kele_innov_919_private_domain_cost",
+  "title": "私域转化成本核算",
+  "domain": "私域转化",
+  "task": "成本核算"
+ },
+ {
+  "n": 920,
+  "name": "kele_innov_920_private_domain_publish",
+  "title": "私域转化发布清单",
+  "domain": "私域转化",
+  "task": "发布清单"
+ },
+ {
+  "n": 921,
+  "name": "kele_innov_921_skill_store_clarify",
+  "title": "技能上架需求澄清",
+  "domain": "技能上架",
+  "task": "需求澄清"
+ },
+ {
+  "n": 922,
+  "name": "kele_innov_922_skill_store_spec",
+  "title": "技能上架规格编写",
+  "domain": "技能上架",
+  "task": "规格编写"
+ },
+ {
+  "n": 923,
+  "name": "kele_innov_923_skill_store_quote",
+  "title": "技能上架报价估算",
+  "domain": "技能上架",
+  "task": "报价估算"
+ },
+ {
+  "n": 924,
+  "name": "kele_innov_924_skill_store_schedule",
+  "title": "技能上架排期计划",
+  "domain": "技能上架",
+  "task": "排期计划"
+ },
+ {
+  "n": 925,
+  "name": "kele_innov_925_skill_store_materials",
+  "title": "技能上架素材清单",
+  "domain": "技能上架",
+  "task": "素材清单"
+ },
+ {
+  "n": 926,
+  "name": "kele_innov_926_skill_store_draft",
+  "title": "技能上架初稿生成",
+  "domain": "技能上架",
+  "task": "初稿生成"
+ },
+ {
+  "n": 927,
+  "name": "kele_innov_927_skill_store_qc",
+  "title": "技能上架质量检查",
+  "domain": "技能上架",
+  "task": "质量检查"
+ },
+ {
+  "n": 928,
+  "name": "kele_innov_928_skill_store_accept",
+  "title": "技能上架证据验收",
+  "domain": "技能上架",
+  "task": "证据验收"
+ },
+ {
+  "n": 929,
+  "name": "kele_innov_929_skill_store_communicate",
+  "title": "技能上架客户沟通",
+  "domain": "技能上架",
+  "task": "客户沟通"
+ },
+ {
+  "n": 930,
+  "name": "kele_innov_930_skill_store_deliver",
+  "title": "技能上架交付打包",
+  "domain": "技能上架",
+  "task": "交付打包"
+ },
+ {
+  "n": 931,
+  "name": "kele_innov_931_skill_store_review",
+  "title": "技能上架复盘改进",
+  "domain": "技能上架",
+  "task": "复盘改进"
+ },
+ {
+  "n": 932,
+  "name": "kele_innov_932_skill_store_risk",
+  "title": "技能上架风险排查",
+  "domain": "技能上架",
+  "task": "风险排查"
+ },
+ {
+  "n": 933,
+  "name": "kele_innov_933_skill_store_data_review",
+  "title": "技能上架数据复盘",
+  "domain": "技能上架",
+  "task": "数据复盘"
+ },
+ {
+  "n": 934,
+  "name": "kele_innov_934_skill_store_copy",
+  "title": "技能上架文案优化",
+  "domain": "技能上架",
+  "task": "文案优化"
+ },
+ {
+  "n": 935,
+  "name": "kele_innov_935_skill_store_automation",
+  "title": "技能上架流程自动化",
+  "domain": "技能上架",
+  "task": "流程自动化"
+ },
+ {
+  "n": 936,
+  "name": "kele_innov_936_skill_store_template",
+  "title": "技能上架模板沉淀",
+  "domain": "技能上架",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 937,
+  "name": "kele_innov_937_skill_store_case",
+  "title": "技能上架案例包装",
+  "domain": "技能上架",
+  "task": "案例包装"
+ },
+ {
+  "n": 938,
+  "name": "kele_innov_938_skill_store_followup",
+  "title": "技能上架跟进提醒",
+  "domain": "技能上架",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 939,
+  "name": "kele_innov_939_skill_store_cost",
+  "title": "技能上架成本核算",
+  "domain": "技能上架",
+  "task": "成本核算"
+ },
+ {
+  "n": 940,
+  "name": "kele_innov_940_skill_store_publish",
+  "title": "技能上架发布清单",
+  "domain": "技能上架",
+  "task": "发布清单"
+ },
+ {
+  "n": 941,
+  "name": "kele_innov_941_model_routing_clarify",
+  "title": "模型路由需求澄清",
+  "domain": "模型路由",
+  "task": "需求澄清"
+ },
+ {
+  "n": 942,
+  "name": "kele_innov_942_model_routing_spec",
+  "title": "模型路由规格编写",
+  "domain": "模型路由",
+  "task": "规格编写"
+ },
+ {
+  "n": 943,
+  "name": "kele_innov_943_model_routing_quote",
+  "title": "模型路由报价估算",
+  "domain": "模型路由",
+  "task": "报价估算"
+ },
+ {
+  "n": 944,
+  "name": "kele_innov_944_model_routing_schedule",
+  "title": "模型路由排期计划",
+  "domain": "模型路由",
+  "task": "排期计划"
+ },
+ {
+  "n": 945,
+  "name": "kele_innov_945_model_routing_materials",
+  "title": "模型路由素材清单",
+  "domain": "模型路由",
+  "task": "素材清单"
+ },
+ {
+  "n": 946,
+  "name": "kele_innov_946_model_routing_draft",
+  "title": "模型路由初稿生成",
+  "domain": "模型路由",
+  "task": "初稿生成"
+ },
+ {
+  "n": 947,
+  "name": "kele_innov_947_model_routing_qc",
+  "title": "模型路由质量检查",
+  "domain": "模型路由",
+  "task": "质量检查"
+ },
+ {
+  "n": 948,
+  "name": "kele_innov_948_model_routing_accept",
+  "title": "模型路由证据验收",
+  "domain": "模型路由",
+  "task": "证据验收"
+ },
+ {
+  "n": 949,
+  "name": "kele_innov_949_model_routing_communicate",
+  "title": "模型路由客户沟通",
+  "domain": "模型路由",
+  "task": "客户沟通"
+ },
+ {
+  "n": 950,
+  "name": "kele_innov_950_model_routing_deliver",
+  "title": "模型路由交付打包",
+  "domain": "模型路由",
+  "task": "交付打包"
+ },
+ {
+  "n": 951,
+  "name": "kele_innov_951_model_routing_review",
+  "title": "模型路由复盘改进",
+  "domain": "模型路由",
+  "task": "复盘改进"
+ },
+ {
+  "n": 952,
+  "name": "kele_innov_952_model_routing_risk",
+  "title": "模型路由风险排查",
+  "domain": "模型路由",
+  "task": "风险排查"
+ },
+ {
+  "n": 953,
+  "name": "kele_innov_953_model_routing_data_review",
+  "title": "模型路由数据复盘",
+  "domain": "模型路由",
+  "task": "数据复盘"
+ },
+ {
+  "n": 954,
+  "name": "kele_innov_954_model_routing_copy",
+  "title": "模型路由文案优化",
+  "domain": "模型路由",
+  "task": "文案优化"
+ },
+ {
+  "n": 955,
+  "name": "kele_innov_955_model_routing_automation",
+  "title": "模型路由流程自动化",
+  "domain": "模型路由",
+  "task": "流程自动化"
+ },
+ {
+  "n": 956,
+  "name": "kele_innov_956_model_routing_template",
+  "title": "模型路由模板沉淀",
+  "domain": "模型路由",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 957,
+  "name": "kele_innov_957_model_routing_case",
+  "title": "模型路由案例包装",
+  "domain": "模型路由",
+  "task": "案例包装"
+ },
+ {
+  "n": 958,
+  "name": "kele_innov_958_model_routing_followup",
+  "title": "模型路由跟进提醒",
+  "domain": "模型路由",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 959,
+  "name": "kele_innov_959_model_routing_cost",
+  "title": "模型路由成本核算",
+  "domain": "模型路由",
+  "task": "成本核算"
+ },
+ {
+  "n": 960,
+  "name": "kele_innov_960_model_routing_publish",
+  "title": "模型路由发布清单",
+  "domain": "模型路由",
+  "task": "发布清单"
+ },
+ {
+  "n": 961,
+  "name": "kele_innov_961_free_quota_clarify",
+  "title": "免费额度需求澄清",
+  "domain": "免费额度",
+  "task": "需求澄清"
+ },
+ {
+  "n": 962,
+  "name": "kele_innov_962_free_quota_spec",
+  "title": "免费额度规格编写",
+  "domain": "免费额度",
+  "task": "规格编写"
+ },
+ {
+  "n": 963,
+  "name": "kele_innov_963_free_quota_quote",
+  "title": "免费额度报价估算",
+  "domain": "免费额度",
+  "task": "报价估算"
+ },
+ {
+  "n": 964,
+  "name": "kele_innov_964_free_quota_schedule",
+  "title": "免费额度排期计划",
+  "domain": "免费额度",
+  "task": "排期计划"
+ },
+ {
+  "n": 965,
+  "name": "kele_innov_965_free_quota_materials",
+  "title": "免费额度素材清单",
+  "domain": "免费额度",
+  "task": "素材清单"
+ },
+ {
+  "n": 966,
+  "name": "kele_innov_966_free_quota_draft",
+  "title": "免费额度初稿生成",
+  "domain": "免费额度",
+  "task": "初稿生成"
+ },
+ {
+  "n": 967,
+  "name": "kele_innov_967_free_quota_qc",
+  "title": "免费额度质量检查",
+  "domain": "免费额度",
+  "task": "质量检查"
+ },
+ {
+  "n": 968,
+  "name": "kele_innov_968_free_quota_accept",
+  "title": "免费额度证据验收",
+  "domain": "免费额度",
+  "task": "证据验收"
+ },
+ {
+  "n": 969,
+  "name": "kele_innov_969_free_quota_communicate",
+  "title": "免费额度客户沟通",
+  "domain": "免费额度",
+  "task": "客户沟通"
+ },
+ {
+  "n": 970,
+  "name": "kele_innov_970_free_quota_deliver",
+  "title": "免费额度交付打包",
+  "domain": "免费额度",
+  "task": "交付打包"
+ },
+ {
+  "n": 971,
+  "name": "kele_innov_971_free_quota_review",
+  "title": "免费额度复盘改进",
+  "domain": "免费额度",
+  "task": "复盘改进"
+ },
+ {
+  "n": 972,
+  "name": "kele_innov_972_free_quota_risk",
+  "title": "免费额度风险排查",
+  "domain": "免费额度",
+  "task": "风险排查"
+ },
+ {
+  "n": 973,
+  "name": "kele_innov_973_free_quota_data_review",
+  "title": "免费额度数据复盘",
+  "domain": "免费额度",
+  "task": "数据复盘"
+ },
+ {
+  "n": 974,
+  "name": "kele_innov_974_free_quota_copy",
+  "title": "免费额度文案优化",
+  "domain": "免费额度",
+  "task": "文案优化"
+ },
+ {
+  "n": 975,
+  "name": "kele_innov_975_free_quota_automation",
+  "title": "免费额度流程自动化",
+  "domain": "免费额度",
+  "task": "流程自动化"
+ },
+ {
+  "n": 976,
+  "name": "kele_innov_976_free_quota_template",
+  "title": "免费额度模板沉淀",
+  "domain": "免费额度",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 977,
+  "name": "kele_innov_977_free_quota_case",
+  "title": "免费额度案例包装",
+  "domain": "免费额度",
+  "task": "案例包装"
+ },
+ {
+  "n": 978,
+  "name": "kele_innov_978_free_quota_followup",
+  "title": "免费额度跟进提醒",
+  "domain": "免费额度",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 979,
+  "name": "kele_innov_979_free_quota_cost",
+  "title": "免费额度成本核算",
+  "domain": "免费额度",
+  "task": "成本核算"
+ },
+ {
+  "n": 980,
+  "name": "kele_innov_980_free_quota_publish",
+  "title": "免费额度发布清单",
+  "domain": "免费额度",
+  "task": "发布清单"
+ },
+ {
+  "n": 981,
+  "name": "kele_innov_981_security_clarify",
+  "title": "安全合规需求澄清",
+  "domain": "安全合规",
+  "task": "需求澄清"
+ },
+ {
+  "n": 982,
+  "name": "kele_innov_982_security_spec",
+  "title": "安全合规规格编写",
+  "domain": "安全合规",
+  "task": "规格编写"
+ },
+ {
+  "n": 983,
+  "name": "kele_innov_983_security_quote",
+  "title": "安全合规报价估算",
+  "domain": "安全合规",
+  "task": "报价估算"
+ },
+ {
+  "n": 984,
+  "name": "kele_innov_984_security_schedule",
+  "title": "安全合规排期计划",
+  "domain": "安全合规",
+  "task": "排期计划"
+ },
+ {
+  "n": 985,
+  "name": "kele_innov_985_security_materials",
+  "title": "安全合规素材清单",
+  "domain": "安全合规",
+  "task": "素材清单"
+ },
+ {
+  "n": 986,
+  "name": "kele_innov_986_security_draft",
+  "title": "安全合规初稿生成",
+  "domain": "安全合规",
+  "task": "初稿生成"
+ },
+ {
+  "n": 987,
+  "name": "kele_innov_987_security_qc",
+  "title": "安全合规质量检查",
+  "domain": "安全合规",
+  "task": "质量检查"
+ },
+ {
+  "n": 988,
+  "name": "kele_innov_988_security_accept",
+  "title": "安全合规证据验收",
+  "domain": "安全合规",
+  "task": "证据验收"
+ },
+ {
+  "n": 989,
+  "name": "kele_innov_989_security_communicate",
+  "title": "安全合规客户沟通",
+  "domain": "安全合规",
+  "task": "客户沟通"
+ },
+ {
+  "n": 990,
+  "name": "kele_innov_990_security_deliver",
+  "title": "安全合规交付打包",
+  "domain": "安全合规",
+  "task": "交付打包"
+ },
+ {
+  "n": 991,
+  "name": "kele_innov_991_security_review",
+  "title": "安全合规复盘改进",
+  "domain": "安全合规",
+  "task": "复盘改进"
+ },
+ {
+  "n": 992,
+  "name": "kele_innov_992_security_risk",
+  "title": "安全合规风险排查",
+  "domain": "安全合规",
+  "task": "风险排查"
+ },
+ {
+  "n": 993,
+  "name": "kele_innov_993_security_data_review",
+  "title": "安全合规数据复盘",
+  "domain": "安全合规",
+  "task": "数据复盘"
+ },
+ {
+  "n": 994,
+  "name": "kele_innov_994_security_copy",
+  "title": "安全合规文案优化",
+  "domain": "安全合规",
+  "task": "文案优化"
+ },
+ {
+  "n": 995,
+  "name": "kele_innov_995_security_automation",
+  "title": "安全合规流程自动化",
+  "domain": "安全合规",
+  "task": "流程自动化"
+ },
+ {
+  "n": 996,
+  "name": "kele_innov_996_security_template",
+  "title": "安全合规模板沉淀",
+  "domain": "安全合规",
+  "task": "模板沉淀"
+ },
+ {
+  "n": 997,
+  "name": "kele_innov_997_security_case",
+  "title": "安全合规案例包装",
+  "domain": "安全合规",
+  "task": "案例包装"
+ },
+ {
+  "n": 998,
+  "name": "kele_innov_998_security_followup",
+  "title": "安全合规跟进提醒",
+  "domain": "安全合规",
+  "task": "跟进提醒"
+ },
+ {
+  "n": 999,
+  "name": "kele_innov_999_security_cost",
+  "title": "安全合规成本核算",
+  "domain": "安全合规",
+  "task": "成本核算"
+ },
+ {
+  "n": 1000,
+  "name": "kele_innov_1000_security_publish",
+  "title": "安全合规发布清单",
+  "domain": "安全合规",
+  "task": "发布清单"
+ }
+]
