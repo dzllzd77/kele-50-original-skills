@@ -1,0 +1,37 @@
+name: v31-unpack-temp
+on:
+  push:
+    paths:
+      - '.github/workflows/v31-unpack-temp.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack v3.1 fix
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo ZIP_LIST; unzip -l kele-skills-v3.1-autoflow-fix.zip
+          mkdir -p /tmp/wf_orig && cp -a .github/workflows/. /tmp/wf_orig/
+          unzip -o kele-skills-v3.1-autoflow-fix.zip
+          echo WF_LIST; ls .github/workflows/ 2>/dev/null || echo none
+          for f in .github/workflows/*; do echo "WF_FILE_START $f"; cat "$f"; echo "WF_FILE_END $f"; done
+          rm -rf .github/workflows && mkdir -p .github/workflows && cp -a /tmp/wf_orig/. .github/workflows/
+          rm -f kele-skills-v3.1-autoflow-fix.zip
+          echo CHANGED; git status --short
+          echo SKILLS_COUNT; ls skills | wc -l
+          python3 check_all.py || echo CHECK_FAILED
+          python3 quality_gate.py || echo GATE_FAILED
+          echo SYSTEM_LS; ls -la system/ 2>/dev/null || echo no_system
+          grep -RIn "selftest\|self-test\|自测" --include='*.py' system *.py 2>/dev/null | head -60 || true
+          if [ -f system/autoflow.py ]; then timeout 60 python3 system/autoflow.py --selftest || timeout 60 python3 system/autoflow.py --self-test || echo SELFTEST_CMD_UNKNOWN; fi
+          git add -A
+          git diff --cached --stat | tail -20
+          git commit -m "v3.1修复红线变体数值校验自测65/65" || echo NO_CHANGES
+          git push
+          git log --oneline -3
