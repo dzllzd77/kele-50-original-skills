@@ -1,6 +1,38 @@
-# 可乐原创中文技能库（1140个，核心重构版）
+# 可乐原创中文技能库 · 1140个技能，一个整体系统
 
-> **往完美重构（2026-12-24）**：承认历史820个域技能为41域×20模板、高度相似。新架构=横向核心骨架1111-1118（只写一份）+46个领域参数包 `domains/*.json`（指标公式/来源周期/阈值基线/异常/人工复核/禁区）+1119参数包加载+1120 DeepSeek可验证推理流水线。历史模板技能已逐个挂接参数包，保留作灵感库；新创作禁止复制模板，须过 `quality_gate.py` 相似度门禁。总数口径:历史1110+ChatGPT\/Muse方法论20(kele_cm_1001-1020)+核心重构10(1111-1120)=1140个目录。详见 [CORE.md](CORE.md)，来源与许可证见 [SOURCES.md](SOURCES.md)。
+[![CI](https://github.com/dzllzd77/kele-50-original-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/dzllzd77/kele-50-original-skills/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**不会编程，也能用AI智能体干活赚钱。** 为中文用户原创的技能系统：赚钱接单、抖音做片、求职投递、模型部署省额度，四条流水线连成一个整体，每条技能带无密钥自测，全部MIT开源。
+
+## 30秒上手
+```bash
+git clone https://github.com/dzllzd77/kele-50-original-skills.git
+cd kele-50-original-skills
+python3 system/dispatch.py "客户要宣传片接单报价"
+python3 check_all.py && python3 case_tests.py
+```
+
+## 数字诚实报（不混报）
+| 层级 | 数量 | 说明 |
+|---|---|---|
+| 核心重构 | 10 | 1111-1120 横向骨架+参数包加载+可验证流水线 |
+| 方法论 | 20 | 1121-1140 ChatGPT/Muse公开方法论中文转化 |
+| 精选真技能 | 200 | 1-200 五类逐条原创+自测 |
+| 模板灵感库 | 820 | 41域×20模板高度相似，已挂46个领域参数包，作选题灵感 |
+| 领域参数包 | 46 | domains/*.json 指标/阈值/禁区参数化 |
+| **合计目录** | **1140** | 编号1-1140唯一无重叠，index.json全量索引 |
+
+## 精选20个先看这些
+1. [报价防亏](skills/kele_orig_01_quote_loss_guard/SKILL.md) · 2. [客户需求澄清](skills/kele_orig_02_client_brief_clarify/SKILL.md) · 3. [三秒钩子](skills/kele_orig_11_three_second_hook/SKILL.md) · 4. [真动态质检](skills/kele_orig_18_true_motion_qc/SKILL.md) · 5. [岗位匹配评分](skills/kele_orig_21_job_match_score/SKILL.md) · 6. [模型路由分诊](skills/kele_orig_31_model_routing_triage/SKILL.md) · 7. [免费额度台账](skills/kele_orig_32_free_quota_ledger/SKILL.md) · 8. [密钥安全](skills/kele_orig_39_secret_safety/SKILL.md) · 9. [套餐升档设计](skills/kele_orig_51_package_upsell_ladder/SKILL.md) · 10. [人物一致性](skills/kele_orig_56_character_consistency/SKILL.md)
+11. [核心澄清规格](skills/kele_innov_1111_core_clarify_spec/SKILL.md) · 12. [核心报价防亏](skills/kele_innov_1112_core_quote_cost/SKILL.md) · 13. [证据验收](skills/kele_innov_1114_core_evidence_accept/SKILL.md) · 14. [安全红线](skills/kele_innov_1116_core_safety_redline/SKILL.md) · 15. [参数包加载](skills/kele_innov_1119_domain_pack_loader/SKILL.md) · 16. [可验证推理流水线](skills/kele_innov_1120_deepseek_verifiable_pipeline/SKILL.md) · 17. [主管只派活](skills/kele_cm_1125_supervisor_dispatch_only/SKILL.md) · 18. [秘书审核汇报](skills/kele_cm_1126_secretary_review_report/SKILL.md) · 19. [技能连接流水线](skills/kele_cm_1129_skill_connection_pipeline/SKILL.md) · 20. [证据先于宣称](skills/kele_cm_1132_evidence_before_claim/SKILL.md)
+
+## 整体系统（不是1140个孤岛）
+`system/dispatch.py` 总调度 → 四条流水线（赚钱/抖音/求职/部署）→ 核心骨架1111-1118 + 领域参数包 → 质量门禁 `quality_gate.py`。抖音获客转订单、成片作求职作品集、部署省额度支撑低成本交付。详见 [CORE.md](CORE.md)，贡献见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+---
+
+> **往完美重构（2026-12-24）**：承认历史820个域技能为41域×20模板、高度相似。新架构=横向核心骨架1111-1118（只写一份）+46个领域参数包 `domains/*.json`（指标公式/来源周期/阈值基线/异常/人工复核/禁区）+1119参数包加载+1120 DeepSeek可验证推理流水线。历史模板技能已逐个挂接参数包，保留作灵感库；新创作禁止复制模板，须过 `quality_gate.py` 相似度门禁。总数口径:历史1110+核心重构10(1111-1120)+ChatGPT/Muse方法论20(1121-1140)=1140，编号1-1140唯一无重叠个目录。详见 [CORE.md](CORE.md)，来源与许可证见 [SOURCES.md](SOURCES.md)。
 
 每个技能含 `SKILL.md`（frontmatter name/description + 用途/输入/步骤/输出/红线）与无密钥自测 `selftest.py`。技能本体是**指导文本（提示词/流程清单）**，不是已实现的自动化程序；执行依赖模型与使用者判断，重要任务请人工复核。
 
