@@ -5,12 +5,12 @@
 **一句话丢进来,执行单拿出去。** 不会编程也能用:自动分诊赚钱接单/抖音做片/求职/部署/办公,
 先问清缺项、排六阶段流水线、报价防亏、红线直接拦截、跟进日期自动排好。
 
-## 30秒上手(先跑旗舰,别先翻1140个)
+## 30秒上手(先跑旗舰,别先翻1141个)
 ```bash
 git clone https://github.com/dzllzd77/kele-50-original-skills.git
 cd kele-50-original-skills
 python3 skills/kele_auto_1141_one_sentence_automation/scripts/autoflow.py "客户要66元宣传片,明天交" --price 66 --hours 1.5
-python3 skills/kele_auto_1141_one_sentence_automation/selftest.py   # 17/17 PASS
+python3 skills/kele_auto_1141_one_sentence_automation/selftest.py   # 65/65 PASS
 ```
 批量:每行一个任务存 tasks.txt → `autoflow.py --batch tasks.txt --out 执行单.md`
 给智能体接力:加 `--json`。
