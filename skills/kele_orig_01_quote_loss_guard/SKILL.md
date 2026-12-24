@@ -1,3 +1,8 @@
+---
+name: kele_orig_01_quote_loss_guard
+description: 报价防亏（kele_orig_01_quote_loss_guard）
+---
+
 # 报价防亏（kele_orig_01_quote_loss_guard）
 
 > 中文原创技能，2026-12-24 创新50技能分片1（赚钱接单）。不复制任何上游文本。

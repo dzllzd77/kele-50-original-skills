@@ -1,5 +1,5 @@
 ---
-name: kele-orig-65-context-tiering-summary
+name: kele_orig_65_context_tiering_summary
 description: 长会话上下文分热温冷三层，冷层滚动摘要、温层按需检索，只把必要上下文送进每次调用，省输入词元不丢关键事实。
 ---
 # 65 会话上下文分层滚动摘要（创新原创中文技能，2026-12-24，模型部署/省额度）

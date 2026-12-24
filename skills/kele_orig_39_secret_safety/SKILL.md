@@ -1,5 +1,5 @@
 ---
-name: kele-orig-39-secret-safety
+name: kele_orig_39_secret_safety
 description: 密钥全生命周期纪律：只进安全存储、聊天出现即按泄露处理、日志台账代码零密钥、疑似泄露先禁用轮换再继续，绝不复述原文。
 ---
 # 39 密钥安全（创新原创中文技能，2026-12-24，分片4-部署/省额度）

@@ -1,5 +1,5 @@
 ---
-name: kele-orig-64-batch-coalescing-offpeak
+name: kele_orig_64_batch_coalescing_offpeak
 description: 把零散小请求合并去重、攒批并排到额度重置后的离峰窗口执行，减少按次计费的浪费与高峰限流撞车。
 ---
 # 64 批处理合并与离峰调度（创新原创中文技能，2026-12-24，模型部署/省额度）

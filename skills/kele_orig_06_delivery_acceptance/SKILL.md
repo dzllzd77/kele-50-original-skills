@@ -1,3 +1,8 @@
+---
+name: kele_orig_06_delivery_acceptance
+description: 交付验收清单（kele_orig_06_delivery_acceptance）
+---
+
 # 交付验收清单（kele_orig_06_delivery_acceptance）
 
 > 中文原创技能，2026-12-24 创新50技能分片1（赚钱接单）。不复制任何上游文本。

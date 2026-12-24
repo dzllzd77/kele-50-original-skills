@@ -1,5 +1,5 @@
 ---
-name: kele-orig-33-rate-limit-backoff
+name: kele_orig_33_rate_limit_backoff
 description: 遇到 429/限流/配额不足时按规则退避、切换或停手：尊重 Retry-After、指数退避加抖动、同厂商不连环重试、硬限流直接停该线路。
 ---
 # 33 限流退避（创新原创中文技能，2026-12-24，分片4-部署/省额度）

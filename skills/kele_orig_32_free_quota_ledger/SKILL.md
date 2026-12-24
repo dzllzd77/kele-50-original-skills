@@ -1,5 +1,5 @@
 ---
-name: kele-orig-32-free-quota-ledger
+name: kele_orig_32_free_quota_ledger
 description: 把各官方免费线路的额度、重置周期、到期日、商用属性与状态记成一本可核对的台账，报数以脚本计数为准，过期先复核官方页。
 ---
 # 32 免费额度台账（创新原创中文技能，2026-12-24，分片4-部署/省额度）

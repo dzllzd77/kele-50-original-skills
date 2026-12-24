@@ -1,3 +1,8 @@
+---
+name: kele_orig_03_sample_close
+description: 样片成交（kele_orig_03_sample_close）
+---
+
 # 样片成交（kele_orig_03_sample_close）
 
 > 中文原创技能，2026-12-24 创新50技能分片1（赚钱接单）。不复制任何上游文本。

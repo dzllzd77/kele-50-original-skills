@@ -1,5 +1,5 @@
 ---
-name: kele-orig-36-model-eval-gate
+name: kele_orig_36_model_eval_gate
 description: 新线路或新模型上线前过评估门禁：固定小题集测准确、格式、延迟与红线，达标才进路由，不达标只作观察不接活。
 ---
 # 36 模型评估门禁（创新原创中文技能，2026-12-24，分片4-部署/省额度）

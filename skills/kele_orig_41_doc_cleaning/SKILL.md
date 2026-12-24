@@ -22,3 +22,8 @@ description: 文档清洗（创新原创中文技能41，通用工具方向）
 
 ## 红线
 客户文件不外传、不上传第三方；数字日期价格不编造不改写；删改留痕可回退。数字、日期、价格不编造，一律以来源为准并标注出处或待确认；客户文件不外传、不上传未经授权的第三方；不含任何密钥、令牌或账号密码。
+
+## 连接应用（2026-12-24 重新学习转化）
+- 流水线：上游 github_docling/markitdown 类文档解析 → 本技能清洗 → 下游 github_slidev_markdown_decks / PPT办公交付
+- 应用验收：输入齐全才执行，输出附改动/待确认清单；数字日期价格以来源为准。
+- 自测：`python3 ~/workspace/custom-skills/kele_orig_41_doc_cleaning/selftest.py` 输出 PASS。

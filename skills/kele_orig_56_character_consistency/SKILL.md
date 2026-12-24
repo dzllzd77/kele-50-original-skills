@@ -1,3 +1,8 @@
+---
+name: kele_orig_56_character_consistency
+description: 56 人物一致性锁定（抖音做片）
+---
+
 # 56 人物一致性锁定（抖音做片）
 
 原创中文技能，为可乐抖音做片与获客自创流程，不复制任何上游文本，不含密钥。

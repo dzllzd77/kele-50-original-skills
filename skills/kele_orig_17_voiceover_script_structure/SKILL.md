@@ -1,3 +1,8 @@
+---
+name: kele_orig_17_voiceover_script_structure
+description: 17 口播稿结构（抖音做片）
+---
+
 # 17 口播稿结构（抖音做片）
 
 原创中文技能，为可乐抖音做片与获客自创流程，不复制任何上游文本，不含密钥。

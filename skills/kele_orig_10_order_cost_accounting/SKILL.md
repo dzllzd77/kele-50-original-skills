@@ -1,3 +1,8 @@
+---
+name: kele_orig_10_order_cost_accounting
+description: 订单成本核算（kele_orig_10_order_cost_accounting）
+---
+
 # 订单成本核算（kele_orig_10_order_cost_accounting）
 
 > 中文原创技能，2026-12-24 创新50技能分片1（赚钱接单）。不复制任何上游文本。

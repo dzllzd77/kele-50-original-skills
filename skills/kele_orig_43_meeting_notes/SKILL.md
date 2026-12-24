@@ -22,3 +22,8 @@ description: 会议纪要（创新原创中文技能43，通用工具方向）
 
 ## 红线
 不编造决议与期限；客户会议内容不外传；敏感信息按参会范围分发。数字、日期、价格不编造，一律以来源为准并标注出处或待确认；客户文件不外传、不上传未经授权的第三方；不含任何密钥、令牌或账号密码。
+
+## 连接应用（2026-12-24 重新学习转化）
+- 流水线：上游 github_funasr/faster_whisper 转写 → 本技能纪要 → 下游待办归档 file_archiving
+- 应用验收：输入齐全才执行，输出附改动/待确认清单；数字日期价格以来源为准。
+- 自测：`python3 ~/workspace/custom-skills/kele_orig_43_meeting_notes/selftest.py` 输出 PASS。

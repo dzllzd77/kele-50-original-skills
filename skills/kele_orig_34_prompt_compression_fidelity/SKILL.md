@@ -1,5 +1,5 @@
 ---
-name: kele-orig-34-prompt-compression-fidelity
+name: kele_orig_34_prompt_compression_fidelity
 description: 把长提示词与长上下文压短省额度，但关键事实、数字、约束、输出格式一字不丢；压完用保真清单逐项核对，核不过不发送。
 ---
 # 34 提示词压缩保真（创新原创中文技能，2026-12-24，分片4-部署/省额度）

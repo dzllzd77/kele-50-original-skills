@@ -1,5 +1,5 @@
 ---
-name: kele-orig-38-browser-tool-selection
+name: kele_orig_38_browser_tool_selection
 description: 按任务选最轻的网页工具：能搜索解决不抓页、能抓页解决不开浏览器、必须登录点击才开云端浏览器，2 路同步上限内排队接力。
 ---
 # 38 浏览器工具选型（创新原创中文技能，2026-12-24，分片4-部署/省额度）

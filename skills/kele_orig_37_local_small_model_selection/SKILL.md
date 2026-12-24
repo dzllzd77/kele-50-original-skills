@@ -1,5 +1,5 @@
 ---
-name: kele-orig-37-local-small-model-selection
+name: kele_orig_37_local_small_model_selection
 description: 在有限内存的沙盒或本机选本地小模型：先算内存账、定上下文与线程、实测速度，再决定承担哪类粗活，不硬塞大模型卡死机器。
 ---
 # 37 本地小模型选型（创新原创中文技能，2026-12-24，分片4-部署/省额度）

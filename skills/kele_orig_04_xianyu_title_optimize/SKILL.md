@@ -1,3 +1,8 @@
+---
+name: kele_orig_04_xianyu_title_optimize
+description: 闲鱼标题优化（kele_orig_04_xianyu_title_optimize）
+---
+
 # 闲鱼标题优化（kele_orig_04_xianyu_title_optimize）
 
 > 中文原创技能，2026-12-24 创新50技能分片1（赚钱接单）。不复制任何上游文本。

@@ -1,5 +1,5 @@
 ---
-name: kele-orig-40-route-health-monitor
+name: kele_orig_40_route_health_monitor
 description: 持续盯各模型线路的成功率、延迟与限流信号，红黄绿分级、连续失败熔断切备选、恢复后小流量验证再回主路。
 ---
 # 40 线路健康监控（创新原创中文技能，2026-12-24，分片4-部署/省额度）

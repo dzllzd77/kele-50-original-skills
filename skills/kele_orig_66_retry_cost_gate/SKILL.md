@@ -1,5 +1,5 @@
 ---
-name: kele-orig-66-retry-cost-gate
+name: kele_orig_66_retry_cost_gate
 description: 给每次重试设成本闸门与幂等键，失败先本地修复、断点续跑只补缺失部分，防止重试把免费额度重复烧掉。
 ---
 # 66 重试防重复计费与断点续跑（创新原创中文技能，2026-12-24，模型部署/省额度）

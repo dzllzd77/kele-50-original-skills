@@ -1,5 +1,5 @@
 ---
-name: kele-orig-31-model-routing-triage
+name: kele_orig_31_model_routing_triage
 description: 按任务类型、复杂度、商用属性与额度把请求分诊到合适的合法模型线路，粗活走免费档、要害活双审，失败跨厂商降级不原地重试。
 ---
 # 31 模型路由分诊（创新原创中文技能，2026-12-24，分片4-部署/省额度）

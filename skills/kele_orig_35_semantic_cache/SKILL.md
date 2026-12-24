@@ -1,5 +1,5 @@
 ---
-name: kele-orig-35-semantic-cache
+name: kele_orig_35_semantic_cache
 description: 意思相同的问题复用已验证答案省额度：相似度门槛、时效过期、商用隔离、易变事实不缓存，命中也要标来源与日期。
 ---
 # 35 语义缓存（创新原创中文技能，2026-12-24，分片4-部署/省额度）

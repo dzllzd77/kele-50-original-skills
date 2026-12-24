@@ -1,5 +1,5 @@
 ---
-name: kele-orig-63-output-budget-guard
+name: kele_orig_63_output_budget_guard
 description: 调用前给每次生成定输出词元预算与截断策略，用长度上限、结构约束和分段续写防止长输出吃光免费额度、截断丢尾。
 ---
 # 63 输出词元预算守卫（创新原创中文技能，2026-12-24，模型部署/省额度）

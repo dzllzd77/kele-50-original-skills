@@ -1,3 +1,8 @@
+---
+name: kele_orig_05_dm_followup_rhythm
+description: 私信跟进节奏（kele_orig_05_dm_followup_rhythm）
+---
+
 # 私信跟进节奏（kele_orig_05_dm_followup_rhythm）
 
 > 中文原创技能，2026-12-24 创新50技能分片1（赚钱接单）。不复制任何上游文本。
